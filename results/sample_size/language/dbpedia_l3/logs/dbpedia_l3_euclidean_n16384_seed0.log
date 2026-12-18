@@ -1,0 +1,17 @@
+=== 2026-12-17 01:29:33 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/language_transformer.py --dataset dbpedia_l3 --mode euclidean --n_train 16384 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/language/dbpedia_l3/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=euclidean dataset=dbpedia_l3 | n_train=16384 -> l_n formula=4 | n_layers used=4
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dot norm_first=False | params=2,043,419
+epochs=15 bs=128 lr=0.0005 wd=0.01 sched=cosine | device=cuda
+================================================================================
+task=single | vocab=30000 | classes=219 | max_len=128 | pool=cls | val=5000 test=60794
+min_steps 2000: epochs 15 -> 16, evaluating every 2 epochs
+ep    2 | lr 4.95e-04 | train loss 4.7170 | val loss 4.2180 acc 17.5200 | best@2 test acc 17.1448 rmse 0.9848 | 1.9s
+ep    4 | lr 4.52e-04 | train loss 3.1570 | val loss 2.8528 acc 45.2000 | best@4 test acc 45.4403 rmse 0.9137 | 1.9s
+ep    6 | lr 3.75e-04 | train loss 1.9696 | val loss 1.9474 acc 61.2400 | best@6 test acc 61.9732 rmse 0.7872 | 1.9s
+ep    8 | lr 2.76e-04 | train loss 1.2634 | val loss 1.4847 acc 69.6600 | best@8 test acc 69.5430 rmse 0.6926 | 1.9s
+ep   10 | lr 1.73e-04 | train loss 0.8604 | val loss 1.2325 acc 74.4600 | best@10 test acc 74.0238 rmse 0.6319 | 1.9s
+ep   12 | lr 8.27e-05 | train loss 0.6597 | val loss 1.1303 acc 76.2200 | best@12 test acc 75.7657 rmse 0.6049 | 1.9s
+ep   14 | lr 2.16e-05 | train loss 0.5706 | val loss 1.0852 acc 77.1600 | best@14 test acc 76.6589 rmse 0.5925 | 1.9s
+ep   16 | lr 0.00e+00 | train loss 0.5535 | val loss 1.0797 acc 77.2400 | best@16 test acc 76.7576 rmse 0.5910 | 1.9s
+FINAL dbpedia_l3 euclidean n=16384 | best epoch 16 | val acc 77.24 | test acc 76.76 (macro-F1 60.29) | test rmse 0.5910 | 59s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/dbpedia_l3/runs/language/dbpedia_l3/dbpedia_l3_euclidean_L4_n16384_seed0.json

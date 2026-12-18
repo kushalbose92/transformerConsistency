@@ -1,0 +1,15 @@
+# Python 3.11. Versions are those of the environment the results were produced with.
+# For GPU, install torch/torchvision from the matching CUDA index, e.g.
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.4.0
+torchvision==0.19.0
+numpy==1.26.4
+matplotlib==3.9.2
+
+# graph datasets: the ZINC / SBM pickles contain DGL graphs, so dgl is needed to unpickle them
+dgl==2.4.0
+
+# data preparation only (prepare_language_data.py)
+nltk==3.10.4
+pandas==2.2.3
+huggingface_hub==2.6.0

@@ -1,0 +1,39 @@
+=== 2026-12-16 15:26:08 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/language_transformer.py --dataset wordnet_hypernym --mode euclidean --n_train 8 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=euclidean dataset=wordnet_hypernym | n_train=8 -> l_n formula=1 | n_layers used=1
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dot norm_first=False | params=33,858
+epochs=30 bs=256 lr=0.0005 wd=0.01 sched=cosine | device=cuda
+================================================================================
+task=pair | vocab=33 | classes=2 | max_len=96 | pool=cls | val=5000 test=20000
+min_steps 2000: epochs 30 -> 2000, evaluating every 67 epochs
+ep   67 | lr 4.99e-04 | train loss 0.0412 | val loss 1.4408 acc 53.0000 | best@67 test acc 53.2700 rmse 0.8829 | 0.0s
+ep  134 | lr 4.95e-04 | train loss 0.0026 | val loss 2.6033 acc 53.2600 | best@134 test acc 53.6150 rmse 0.9370 | 0.0s
+ep  201 | lr 4.88e-04 | train loss 0.0013 | val loss 3.0914 acc 52.7800 | best@134 test acc 53.6150 rmse 0.9370 | 0.0s
+ep  268 | lr 4.78e-04 | train loss 0.0006 | val loss 3.3348 acc 53.0200 | best@134 test acc 53.6150 rmse 0.9370 | 0.0s
+ep  335 | lr 4.66e-04 | train loss 0.0005 | val loss 3.4365 acc 53.3000 | best@335 test acc 53.7050 rmse 0.9499 | 0.0s
+ep  402 | lr 4.52e-04 | train loss 0.0002 | val loss 3.5761 acc 53.2800 | best@335 test acc 53.7050 rmse 0.9499 | 0.0s
+ep  469 | lr 4.35e-04 | train loss 0.0006 | val loss 3.7105 acc 53.1600 | best@335 test acc 53.7050 rmse 0.9499 | 0.0s
+ep  536 | lr 4.17e-04 | train loss 0.0003 | val loss 3.7830 acc 53.1600 | best@335 test acc 53.7050 rmse 0.9499 | 0.0s
+ep  603 | lr 3.96e-04 | train loss 0.0005 | val loss 3.8411 acc 53.2200 | best@335 test acc 53.7050 rmse 0.9499 | 0.0s
+ep  670 | lr 3.74e-04 | train loss 0.0003 | val loss 3.8862 acc 53.5200 | best@670 test acc 53.7650 rmse 0.9539 | 0.0s
+ep  737 | lr 3.51e-04 | train loss 0.0002 | val loss 3.9256 acc 53.6000 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep  804 | lr 3.26e-04 | train loss 0.0001 | val loss 3.9822 acc 53.4400 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep  871 | lr 3.01e-04 | train loss 0.0002 | val loss 4.0296 acc 53.3600 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep  938 | lr 2.75e-04 | train loss 0.0002 | val loss 4.0619 acc 53.3200 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 1005 | lr 2.48e-04 | train loss 0.0001 | val loss 4.0765 acc 53.5000 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 1072 | lr 2.22e-04 | train loss 0.0002 | val loss 4.0958 acc 53.5200 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 1139 | lr 1.96e-04 | train loss 0.0002 | val loss 4.1343 acc 53.3600 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 1206 | lr 1.71e-04 | train loss 0.0001 | val loss 4.1444 acc 53.4400 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 1273 | lr 1.46e-04 | train loss 0.0001 | val loss 4.1463 acc 53.6000 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 1340 | lr 1.23e-04 | train loss 0.0001 | val loss 4.1639 acc 53.5200 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 1407 | lr 1.01e-04 | train loss 0.0001 | val loss 4.1884 acc 53.4600 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 1474 | lr 8.07e-05 | train loss 0.0002 | val loss 4.2045 acc 53.3600 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 1541 | lr 6.23e-05 | train loss 0.0001 | val loss 4.2025 acc 53.5000 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 1608 | lr 4.60e-05 | train loss 0.0001 | val loss 4.2081 acc 53.5000 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 1675 | lr 3.19e-05 | train loss 0.0001 | val loss 4.2092 acc 53.5600 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 1742 | lr 2.03e-05 | train loss 0.0001 | val loss 4.2128 acc 53.5600 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 1809 | lr 1.12e-05 | train loss 0.0002 | val loss 4.2142 acc 53.5600 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 1876 | lr 4.73e-06 | train loss 0.0001 | val loss 4.2161 acc 53.5800 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 1943 | lr 1.00e-06 | train loss 0.0001 | val loss 4.2162 acc 53.5800 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+ep 2000 | lr 0.00e+00 | train loss 0.0001 | val loss 4.2162 acc 53.5800 | best@737 test acc 53.7850 rmse 0.9537 | 0.0s
+FINAL wordnet_hypernym euclidean n=8 | best epoch 737 | val acc 53.60 | test acc 53.79 (macro-F1 45.16) | test rmse 0.9537 | 38s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs/language/wordnet_hypernym/wordnet_hypernym_euclidean_L1_n8_seed0.json

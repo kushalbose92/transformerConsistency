@@ -1,0 +1,51 @@
+=== 2026-12-16 16:50:13 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/vision_transformer.py --dataset MNIST --mode euclidean --n_train 2048 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/MNIST/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=euclidean dataset=MNIST | n_train=2048 -> l_n formula=3 | n_layers used=3
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dot norm_first=False | params=80,778
+epochs=50 bs=128 lr=0.001 wd=0.05 sched=cosine | device=cuda
+================================================================================
+patch=4 -> 49 tokens (+CLS) | augment=False | pool=cls | val=5000 test=10000
+min_steps 2000: epochs 50 -> 125, evaluating every 3 epochs
+ep    3 | lr 1.00e-03 | train loss 1.8988 | val loss 1.6454 acc 42.9000 | best@3 test acc 43.4400 rmse 0.8457 | 0.2s
+ep    6 | lr 9.97e-04 | train loss 1.0049 | val loss 0.8044 acc 77.3400 | best@6 test acc 78.6200 rmse 0.5939 | 0.2s
+ep    9 | lr 9.92e-04 | train loss 0.6507 | val loss 0.5767 acc 82.3600 | best@9 test acc 83.4100 rmse 0.5024 | 0.2s
+ep   12 | lr 9.84e-04 | train loss 0.4402 | val loss 0.4456 acc 86.4600 | best@12 test acc 86.8100 rmse 0.4431 | 0.2s
+ep   15 | lr 9.73e-04 | train loss 0.3418 | val loss 0.3929 acc 88.3400 | best@15 test acc 88.9800 rmse 0.4083 | 0.2s
+ep   18 | lr 9.59e-04 | train loss 0.2645 | val loss 0.3899 acc 88.0600 | best@15 test acc 88.9800 rmse 0.4083 | 0.2s
+ep   21 | lr 9.42e-04 | train loss 0.1930 | val loss 0.3434 acc 89.8200 | best@21 test acc 90.4100 rmse 0.3767 | 0.2s
+ep   24 | lr 9.23e-04 | train loss 0.1597 | val loss 0.3426 acc 90.3400 | best@24 test acc 90.5600 rmse 0.3742 | 0.2s
+ep   27 | lr 9.01e-04 | train loss 0.1416 | val loss 0.3515 acc 89.9800 | best@24 test acc 90.5600 rmse 0.3742 | 0.2s
+ep   30 | lr 8.77e-04 | train loss 0.1180 | val loss 0.3704 acc 89.6000 | best@24 test acc 90.5600 rmse 0.3742 | 0.2s
+ep   33 | lr 8.51e-04 | train loss 0.0854 | val loss 0.3981 acc 89.0600 | best@24 test acc 90.5600 rmse 0.3742 | 0.2s
+ep   36 | lr 8.23e-04 | train loss 0.0785 | val loss 0.3572 acc 90.3800 | best@36 test acc 91.1100 rmse 0.3751 | 0.2s
+ep   39 | lr 7.93e-04 | train loss 0.0565 | val loss 0.3807 acc 90.0600 | best@36 test acc 91.1100 rmse 0.3751 | 0.2s
+ep   42 | lr 7.61e-04 | train loss 0.0422 | val loss 0.4066 acc 89.6800 | best@36 test acc 91.1100 rmse 0.3751 | 0.2s
+ep   45 | lr 7.28e-04 | train loss 0.0411 | val loss 0.3775 acc 90.4800 | best@45 test acc 91.2500 rmse 0.3728 | 0.2s
+ep   48 | lr 6.93e-04 | train loss 0.0312 | val loss 0.4119 acc 90.1600 | best@45 test acc 91.2500 rmse 0.3728 | 0.2s
+ep   51 | lr 6.57e-04 | train loss 0.0378 | val loss 0.3865 acc 90.9200 | best@51 test acc 91.4900 rmse 0.3703 | 0.2s
+ep   54 | lr 6.20e-04 | train loss 0.0256 | val loss 0.4230 acc 90.6600 | best@51 test acc 91.4900 rmse 0.3703 | 0.2s
+ep   57 | lr 5.83e-04 | train loss 0.0190 | val loss 0.3938 acc 91.2200 | best@57 test acc 91.6900 rmse 0.3669 | 0.2s
+ep   60 | lr 5.45e-04 | train loss 0.0155 | val loss 0.4117 acc 91.1600 | best@57 test acc 91.6900 rmse 0.3669 | 0.2s
+ep   63 | lr 5.06e-04 | train loss 0.0133 | val loss 0.4217 acc 90.7400 | best@57 test acc 91.6900 rmse 0.3669 | 0.2s
+ep   66 | lr 4.68e-04 | train loss 0.0072 | val loss 0.4153 acc 91.3400 | best@66 test acc 91.7900 rmse 0.3685 | 0.2s
+ep   69 | lr 4.30e-04 | train loss 0.0126 | val loss 0.4315 acc 90.9800 | best@66 test acc 91.7900 rmse 0.3685 | 0.2s
+ep   72 | lr 3.92e-04 | train loss 0.0080 | val loss 0.4141 acc 91.1400 | best@66 test acc 91.7900 rmse 0.3685 | 0.2s
+ep   75 | lr 3.55e-04 | train loss 0.0064 | val loss 0.4111 acc 91.5400 | best@75 test acc 92.1200 rmse 0.3665 | 0.2s
+ep   78 | lr 3.19e-04 | train loss 0.0047 | val loss 0.4181 acc 91.5800 | best@78 test acc 92.2700 rmse 0.3624 | 0.2s
+ep   81 | lr 2.84e-04 | train loss 0.0047 | val loss 0.4293 acc 91.3000 | best@78 test acc 92.2700 rmse 0.3624 | 0.2s
+ep   84 | lr 2.50e-04 | train loss 0.0060 | val loss 0.4260 acc 91.5000 | best@78 test acc 92.2700 rmse 0.3624 | 0.2s
+ep   87 | lr 2.18e-04 | train loss 0.0039 | val loss 0.4254 acc 91.5800 | best@78 test acc 92.2700 rmse 0.3624 | 0.2s
+ep   90 | lr 1.87e-04 | train loss 0.0031 | val loss 0.4146 acc 91.7600 | best@90 test acc 92.2700 rmse 0.3593 | 0.2s
+ep   93 | lr 1.58e-04 | train loss 0.0030 | val loss 0.4208 acc 91.6600 | best@90 test acc 92.2700 rmse 0.3593 | 0.2s
+ep   96 | lr 1.31e-04 | train loss 0.0020 | val loss 0.4183 acc 91.6600 | best@90 test acc 92.2700 rmse 0.3593 | 0.2s
+ep   99 | lr 1.06e-04 | train loss 0.0031 | val loss 0.4227 acc 91.7400 | best@90 test acc 92.2700 rmse 0.3593 | 0.2s
+ep  102 | lr 8.38e-05 | train loss 0.0020 | val loss 0.4265 acc 91.6000 | best@90 test acc 92.2700 rmse 0.3593 | 0.2s
+ep  105 | lr 6.38e-05 | train loss 0.0030 | val loss 0.4190 acc 91.7400 | best@90 test acc 92.2700 rmse 0.3593 | 0.2s
+ep  108 | lr 4.64e-05 | train loss 0.0021 | val loss 0.4186 acc 91.7800 | best@108 test acc 92.4100 rmse 0.3582 | 0.2s
+ep  111 | lr 3.16e-05 | train loss 0.0018 | val loss 0.4182 acc 91.8200 | best@111 test acc 92.4500 rmse 0.3575 | 0.2s
+ep  114 | lr 1.96e-05 | train loss 0.0025 | val loss 0.4200 acc 91.7400 | best@111 test acc 92.4500 rmse 0.3575 | 0.2s
+ep  117 | lr 1.04e-05 | train loss 0.0017 | val loss 0.4204 acc 91.7400 | best@111 test acc 92.4500 rmse 0.3575 | 0.2s
+ep  120 | lr 4.07e-06 | train loss 0.0017 | val loss 0.4191 acc 91.8000 | best@111 test acc 92.4500 rmse 0.3575 | 0.2s
+ep  123 | lr 6.52e-07 | train loss 0.0017 | val loss 0.4189 acc 91.8000 | best@111 test acc 92.4500 rmse 0.3575 | 0.2s
+ep  125 | lr 0.00e+00 | train loss 0.0017 | val loss 0.4189 acc 91.8000 | best@111 test acc 92.4500 rmse 0.3575 | 0.2s
+FINAL MNIST euclidean n=2048 | best epoch 111 | val acc 91.82 | test acc 92.45 | test rmse 0.3575 | 51s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/MNIST/runs/vision/MNIST/MNIST_euclidean_L3_n2048_seed0.json

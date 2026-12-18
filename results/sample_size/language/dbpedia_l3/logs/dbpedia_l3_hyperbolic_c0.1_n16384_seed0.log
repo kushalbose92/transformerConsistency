@@ -1,0 +1,17 @@
+=== 2026-12-17 01:30:47 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/language_transformer.py --dataset dbpedia_l3 --mode hyperbolic --c 0.1 --n_train 16384 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/language/dbpedia_l3/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=dbpedia_l3 | n_train=16384 -> l_n formula=4 | n_layers used=4
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=2,043,435
+epochs=15 bs=128 lr=0.0005 wd=0.01 sched=cosine | device=cuda
+================================================================================
+task=single | vocab=30000 | classes=219 | max_len=128 | pool=cls | val=5000 test=60794
+min_steps 2000: epochs 15 -> 16, evaluating every 2 epochs
+ep    2 | lr 4.95e-04 | train loss 4.9044 | val loss 4.3696 acc 14.5000 | best@2 test acc 14.4060 rmse 0.9877 | 18.7s c=0.100
+ep    4 | lr 4.52e-04 | train loss 2.9621 | val loss 2.5039 acc 56.6800 | best@4 test acc 56.9316 rmse 0.8661 | 18.0s c=0.100
+ep    6 | lr 3.75e-04 | train loss 1.5287 | val loss 1.4353 acc 74.9600 | best@6 test acc 74.2754 rmse 0.6733 | 18.2s c=0.100
+ep    8 | lr 2.76e-04 | train loss 0.7995 | val loss 0.9864 acc 80.7200 | best@8 test acc 80.4849 rmse 0.5615 | 18.0s c=0.100
+ep   10 | lr 1.73e-04 | train loss 0.4708 | val loss 0.8229 acc 83.0000 | best@10 test acc 82.9079 rmse 0.5148 | 18.5s c=0.100
+ep   12 | lr 8.27e-05 | train loss 0.3237 | val loss 0.7546 acc 83.9600 | best@12 test acc 83.8109 rmse 0.4951 | 18.2s c=0.100
+ep   14 | lr 2.16e-05 | train loss 0.2643 | val loss 0.7313 acc 84.2200 | best@14 test acc 84.1761 rmse 0.4881 | 18.5s c=0.100
+ep   16 | lr 0.00e+00 | train loss 0.2536 | val loss 0.7292 acc 84.1600 | best@14 test acc 84.1761 rmse 0.4881 | 18.2s c=0.100
+FINAL dbpedia_l3 hyperbolic_c0.1 n=16384 | best epoch 14 | val acc 84.22 | test acc 84.18 (macro-F1 75.55) | test rmse 0.4881 | 445s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/dbpedia_l3/runs/language/dbpedia_l3/dbpedia_l3_hyperbolic_c0.1_L4_n16384_seed0.json

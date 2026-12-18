@@ -1,0 +1,72 @@
+=== 2026-12-16 23:21:08 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/vision_transformer.py --dataset CIFAR10 --mode hyperbolic --c 1.0 --n_train 2048 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/CIFAR10/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=CIFAR10 | n_train=2048 -> l_n formula=3 | n_layers used=3
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=83,798
+epochs=100 bs=128 lr=0.001 wd=0.05 sched=cosine | device=cuda
+================================================================================
+patch=4 -> 64 tokens (+CLS) | augment=True | pool=cls | val=5000 test=10000
+min_steps 2000: epochs 100 -> 125, evaluating every 2 epochs
+ep    2 | lr 4.12e-04 | train loss 2.2699 | val loss 2.2337 acc 18.0800 | best@2 test acc 18.0600 rmse 0.9395 | 1.8s c=1.000
+ep    4 | lr 8.13e-04 | train loss 2.0918 | val loss 2.0815 acc 22.7600 | best@4 test acc 23.3700 rmse 0.9220 | 1.8s c=1.000
+ep    6 | lr 1.00e-03 | train loss 1.9880 | val loss 1.9546 acc 26.8800 | best@6 test acc 27.6300 rmse 0.9051 | 1.8s c=1.000
+ep    8 | lr 9.98e-04 | train loss 1.8961 | val loss 1.8777 acc 30.3400 | best@8 test acc 31.1300 rmse 0.8917 | 1.7s c=1.000
+ep   10 | lr 9.96e-04 | train loss 1.8396 | val loss 1.8142 acc 33.5200 | best@10 test acc 34.3900 rmse 0.8818 | 1.7s c=1.000
+ep   12 | lr 9.92e-04 | train loss 1.7715 | val loss 1.7944 acc 32.8000 | best@10 test acc 34.3900 rmse 0.8818 | 1.8s c=1.000
+ep   14 | lr 9.86e-04 | train loss 1.7300 | val loss 1.7488 acc 35.0600 | best@14 test acc 35.7000 rmse 0.8730 | 1.7s c=1.000
+ep   16 | lr 9.79e-04 | train loss 1.6669 | val loss 1.7349 acc 34.9400 | best@14 test acc 35.7000 rmse 0.8730 | 1.8s c=1.000
+ep   18 | lr 9.71e-04 | train loss 1.6618 | val loss 1.7318 acc 36.1200 | best@18 test acc 36.9700 rmse 0.8675 | 1.8s c=1.000
+ep   20 | lr 9.62e-04 | train loss 1.6368 | val loss 1.7040 acc 36.5200 | best@20 test acc 37.8800 rmse 0.8619 | 1.8s c=1.000
+ep   22 | lr 9.51e-04 | train loss 1.6008 | val loss 1.6616 acc 38.8200 | best@22 test acc 40.2000 rmse 0.8536 | 1.7s c=1.000
+ep   24 | lr 9.39e-04 | train loss 1.5518 | val loss 1.6165 acc 40.4600 | best@24 test acc 41.2800 rmse 0.8470 | 1.8s c=1.000
+ep   26 | lr 9.26e-04 | train loss 1.5328 | val loss 1.6134 acc 40.4200 | best@24 test acc 41.2800 rmse 0.8470 | 1.8s c=1.000
+ep   28 | lr 9.12e-04 | train loss 1.5232 | val loss 1.6629 acc 40.1800 | best@24 test acc 41.2800 rmse 0.8470 | 1.7s c=1.000
+ep   30 | lr 8.97e-04 | train loss 1.5393 | val loss 1.5919 acc 42.6400 | best@30 test acc 42.6900 rmse 0.8405 | 1.7s c=1.000
+ep   32 | lr 8.80e-04 | train loss 1.4596 | val loss 1.5586 acc 43.2400 | best@32 test acc 43.5400 rmse 0.8373 | 1.8s c=1.000
+ep   34 | lr 8.63e-04 | train loss 1.4392 | val loss 1.5954 acc 43.0400 | best@32 test acc 43.5400 rmse 0.8373 | 1.7s c=1.000
+ep   36 | lr 8.44e-04 | train loss 1.4508 | val loss 1.5744 acc 42.1000 | best@32 test acc 43.5400 rmse 0.8373 | 1.7s c=1.000
+ep   38 | lr 8.25e-04 | train loss 1.4056 | val loss 1.5276 acc 44.1600 | best@38 test acc 45.1800 rmse 0.8275 | 1.8s c=1.000
+ep   40 | lr 8.04e-04 | train loss 1.3732 | val loss 1.5400 acc 44.3400 | best@40 test acc 44.6600 rmse 0.8318 | 1.7s c=1.000
+ep   42 | lr 7.83e-04 | train loss 1.3539 | val loss 1.4869 acc 45.5200 | best@42 test acc 46.3400 rmse 0.8222 | 1.7s c=1.000
+ep   44 | lr 7.61e-04 | train loss 1.3571 | val loss 1.5258 acc 44.8000 | best@42 test acc 46.3400 rmse 0.8222 | 1.8s c=1.000
+ep   46 | lr 7.39e-04 | train loss 1.3266 | val loss 1.5115 acc 46.3800 | best@46 test acc 45.7900 rmse 0.8271 | 1.7s c=1.000
+ep   48 | lr 7.15e-04 | train loss 1.3064 | val loss 1.5530 acc 44.4000 | best@46 test acc 45.7900 rmse 0.8271 | 1.8s c=1.000
+ep   50 | lr 6.91e-04 | train loss 1.3095 | val loss 1.4967 acc 45.3600 | best@46 test acc 45.7900 rmse 0.8271 | 1.7s c=1.000
+ep   52 | lr 6.67e-04 | train loss 1.2786 | val loss 1.5044 acc 46.2400 | best@46 test acc 45.7900 rmse 0.8271 | 1.8s c=1.000
+ep   54 | lr 6.42e-04 | train loss 1.2944 | val loss 1.4683 acc 47.1600 | best@54 test acc 47.3700 rmse 0.8179 | 1.8s c=1.000
+ep   56 | lr 6.17e-04 | train loss 1.2902 | val loss 1.4849 acc 46.9400 | best@54 test acc 47.3700 rmse 0.8179 | 1.8s c=1.000
+ep   58 | lr 5.91e-04 | train loss 1.2713 | val loss 1.5025 acc 45.8600 | best@54 test acc 47.3700 rmse 0.8179 | 1.7s c=1.000
+ep   60 | lr 5.65e-04 | train loss 1.2679 | val loss 1.5043 acc 45.9200 | best@54 test acc 47.3700 rmse 0.8179 | 1.7s c=1.000
+ep   62 | lr 5.39e-04 | train loss 1.2346 | val loss 1.4471 acc 48.2600 | best@62 test acc 49.0800 rmse 0.8098 | 1.7s c=1.000
+ep   64 | lr 5.13e-04 | train loss 1.2266 | val loss 1.4782 acc 47.6800 | best@62 test acc 49.0800 rmse 0.8098 | 1.8s c=1.000
+ep   66 | lr 4.87e-04 | train loss 1.1847 | val loss 1.4844 acc 47.5600 | best@62 test acc 49.0800 rmse 0.8098 | 1.8s c=1.000
+ep   68 | lr 4.61e-04 | train loss 1.1991 | val loss 1.4660 acc 48.4000 | best@68 test acc 48.7800 rmse 0.8118 | 1.8s c=1.000
+ep   70 | lr 4.35e-04 | train loss 1.1846 | val loss 1.4428 acc 48.6400 | best@70 test acc 49.4600 rmse 0.8081 | 1.8s c=1.000
+ep   72 | lr 4.09e-04 | train loss 1.1996 | val loss 1.4860 acc 48.2400 | best@70 test acc 49.4600 rmse 0.8081 | 1.7s c=1.000
+ep   74 | lr 3.83e-04 | train loss 1.1795 | val loss 1.4912 acc 48.0200 | best@70 test acc 49.4600 rmse 0.8081 | 1.8s c=1.000
+ep   76 | lr 3.58e-04 | train loss 1.1772 | val loss 1.4621 acc 48.8800 | best@76 test acc 48.9700 rmse 0.8126 | 1.7s c=1.000
+ep   78 | lr 3.33e-04 | train loss 1.1569 | val loss 1.4219 acc 49.8000 | best@78 test acc 49.9900 rmse 0.8040 | 1.8s c=1.000
+ep   80 | lr 3.09e-04 | train loss 1.1614 | val loss 1.4357 acc 49.7400 | best@78 test acc 49.9900 rmse 0.8040 | 1.7s c=1.000
+ep   82 | lr 2.85e-04 | train loss 1.1531 | val loss 1.4373 acc 49.2800 | best@78 test acc 49.9900 rmse 0.8040 | 1.7s c=1.000
+ep   84 | lr 2.61e-04 | train loss 1.1029 | val loss 1.4307 acc 49.1400 | best@78 test acc 49.9900 rmse 0.8040 | 1.7s c=1.000
+ep   86 | lr 2.39e-04 | train loss 1.1179 | val loss 1.4402 acc 49.1400 | best@78 test acc 49.9900 rmse 0.8040 | 1.7s c=1.000
+ep   88 | lr 2.17e-04 | train loss 1.1023 | val loss 1.4301 acc 49.5400 | best@78 test acc 49.9900 rmse 0.8040 | 1.7s c=1.000
+ep   90 | lr 1.96e-04 | train loss 1.1047 | val loss 1.4356 acc 49.5800 | best@78 test acc 49.9900 rmse 0.8040 | 1.8s c=1.000
+ep   92 | lr 1.75e-04 | train loss 1.0923 | val loss 1.4248 acc 49.9800 | best@92 test acc 50.1300 rmse 0.8041 | 1.7s c=1.000
+ep   94 | lr 1.56e-04 | train loss 1.0860 | val loss 1.4420 acc 49.6200 | best@92 test acc 50.1300 rmse 0.8041 | 1.8s c=1.000
+ep   96 | lr 1.37e-04 | train loss 1.0924 | val loss 1.4433 acc 49.6200 | best@92 test acc 50.1300 rmse 0.8041 | 1.7s c=1.000
+ep   98 | lr 1.20e-04 | train loss 1.0993 | val loss 1.4483 acc 49.3400 | best@92 test acc 50.1300 rmse 0.8041 | 1.8s c=1.000
+ep  100 | lr 1.03e-04 | train loss 1.0820 | val loss 1.4323 acc 50.0800 | best@100 test acc 50.9400 rmse 0.8042 | 1.7s c=1.000
+ep  102 | lr 8.79e-05 | train loss 1.0720 | val loss 1.4331 acc 50.1600 | best@102 test acc 50.8500 rmse 0.8056 | 1.8s c=1.000
+ep  104 | lr 7.37e-05 | train loss 1.0801 | val loss 1.4323 acc 49.8800 | best@102 test acc 50.8500 rmse 0.8056 | 1.8s c=1.000
+ep  106 | lr 6.06e-05 | train loss 1.0793 | val loss 1.4219 acc 50.1400 | best@102 test acc 50.8500 rmse 0.8056 | 2.0s c=1.000
+ep  108 | lr 4.87e-05 | train loss 1.0945 | val loss 1.4227 acc 50.0800 | best@102 test acc 50.8500 rmse 0.8056 | 2.1s c=1.000
+ep  110 | lr 3.81e-05 | train loss 1.0513 | val loss 1.4254 acc 50.1600 | best@102 test acc 50.8500 rmse 0.8056 | 1.7s c=1.000
+ep  112 | lr 2.87e-05 | train loss 1.0651 | val loss 1.4242 acc 50.2800 | best@112 test acc 51.0700 rmse 0.8031 | 1.7s c=1.000
+ep  114 | lr 2.06e-05 | train loss 1.0439 | val loss 1.4190 acc 50.7200 | best@114 test acc 51.0400 rmse 0.8021 | 1.7s c=1.000
+ep  116 | lr 1.38e-05 | train loss 1.0550 | val loss 1.4251 acc 50.2000 | best@114 test acc 51.0400 rmse 0.8021 | 1.7s c=1.000
+ep  118 | lr 8.37e-06 | train loss 1.0581 | val loss 1.4234 acc 50.3000 | best@114 test acc 51.0400 rmse 0.8021 | 1.8s c=1.000
+ep  120 | lr 4.28e-06 | train loss 1.0461 | val loss 1.4215 acc 50.4200 | best@114 test acc 51.0400 rmse 0.8021 | 1.7s c=1.000
+ep  122 | lr 1.54e-06 | train loss 1.0545 | val loss 1.4209 acc 50.4200 | best@114 test acc 51.0400 rmse 0.8021 | 1.9s c=1.000
+ep  124 | lr 1.71e-07 | train loss 1.0778 | val loss 1.4212 acc 50.4200 | best@114 test acc 51.0400 rmse 0.8021 | 1.8s c=1.000
+ep  125 | lr 0.00e+00 | train loss 1.0477 | val loss 1.4212 acc 50.4200 | best@114 test acc 51.0400 rmse 0.8021 | 1.7s c=1.000
+FINAL CIFAR10 hyperbolic_c1 n=2048 | best epoch 114 | val acc 50.72 | test acc 51.04 | test rmse 0.8021 | 379s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/CIFAR10/runs/vision/CIFAR10/CIFAR10_hyperbolic_c1_L3_n2048_seed0.json

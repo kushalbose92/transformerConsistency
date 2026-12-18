@@ -1,0 +1,142 @@
+=== 2026-12-16 22:50:46 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/graph_transformer.py --dataset PATTERN --mode hyperbolic --c 1.0 --n_train 128 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/PATTERN/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=PATTERN | n_train=128 -> l_n formula=1 | n_layers used=1
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=28,386
+epochs=500 bs=32 lr=0.0005 wd=0.0 sched=plateau | device=cuda
+================================================================================
+node types=3 edge types=1 classes/out=2 pe_dim=2 full_graph=False edge_bias=True
+ep    1 | lr 5.00e-04 | train loss 0.6961 | val loss 0.6932 acc 50.3798 | best@1 test acc 50.5305 rmse 0.7064 | 0.9s c=1.000
+ep    2 | lr 5.00e-04 | train loss 0.6934 | val loss 0.6939 acc 50.0000 | best@1 test acc 50.5305 rmse 0.7064 | 0.2s c=1.000
+ep    3 | lr 5.00e-04 | train loss 0.6938 | val loss 0.6932 acc 50.0000 | best@1 test acc 50.5305 rmse 0.7064 | 0.2s c=1.000
+ep    4 | lr 5.00e-04 | train loss 0.6931 | val loss 0.6931 acc 50.0000 | best@1 test acc 50.5305 rmse 0.7064 | 0.2s c=1.000
+ep    5 | lr 5.00e-04 | train loss 0.6932 | val loss 0.6933 acc 50.0000 | best@1 test acc 50.5305 rmse 0.7064 | 0.2s c=1.000
+ep    6 | lr 5.00e-04 | train loss 0.6932 | val loss 0.6931 acc 50.1078 | best@1 test acc 50.5305 rmse 0.7064 | 0.2s c=1.000
+ep    7 | lr 5.00e-04 | train loss 0.6930 | val loss 0.6931 acc 50.3798 | best@1 test acc 50.5305 rmse 0.7064 | 0.2s c=1.000
+ep    8 | lr 5.00e-04 | train loss 0.6930 | val loss 0.6931 acc 50.3798 | best@1 test acc 50.5305 rmse 0.7064 | 0.2s c=1.000
+ep    9 | lr 5.00e-04 | train loss 0.6930 | val loss 0.6930 acc 51.4187 | best@9 test acc 51.4736 rmse 0.7076 | 0.2s c=1.000
+ep   10 | lr 5.00e-04 | train loss 0.6930 | val loss 0.6930 acc 50.5082 | best@9 test acc 51.4736 rmse 0.7076 | 0.2s c=1.000
+ep   11 | lr 5.00e-04 | train loss 0.6930 | val loss 0.6930 acc 51.7896 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   12 | lr 5.00e-04 | train loss 0.6929 | val loss 0.6930 acc 50.4311 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   13 | lr 5.00e-04 | train loss 0.6929 | val loss 0.6930 acc 50.4531 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   14 | lr 5.00e-04 | train loss 0.6929 | val loss 0.6930 acc 50.4011 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   15 | lr 5.00e-04 | train loss 0.6929 | val loss 0.6930 acc 50.8949 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   16 | lr 5.00e-04 | train loss 0.6929 | val loss 0.6930 acc 50.7825 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   17 | lr 5.00e-04 | train loss 0.6929 | val loss 0.6930 acc 50.8558 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   18 | lr 5.00e-04 | train loss 0.6929 | val loss 0.6930 acc 51.4309 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   19 | lr 5.00e-04 | train loss 0.6929 | val loss 0.6930 acc 50.9570 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   20 | lr 5.00e-04 | train loss 0.6929 | val loss 0.6930 acc 50.5148 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   21 | lr 2.50e-04 | train loss 0.6929 | val loss 0.6930 acc 50.4923 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   22 | lr 2.50e-04 | train loss 0.6929 | val loss 0.6930 acc 50.5721 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   23 | lr 2.50e-04 | train loss 0.6929 | val loss 0.6929 acc 51.0650 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   24 | lr 2.50e-04 | train loss 0.6929 | val loss 0.6930 acc 51.3836 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   25 | lr 2.50e-04 | train loss 0.6929 | val loss 0.6929 acc 51.0087 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   26 | lr 2.50e-04 | train loss 0.6929 | val loss 0.6930 acc 50.9309 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   27 | lr 2.50e-04 | train loss 0.6929 | val loss 0.6929 acc 51.4552 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   28 | lr 2.50e-04 | train loss 0.6929 | val loss 0.6929 acc 50.9818 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   29 | lr 2.50e-04 | train loss 0.6929 | val loss 0.6929 acc 50.7356 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   30 | lr 2.50e-04 | train loss 0.6928 | val loss 0.6929 acc 50.5251 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   31 | lr 2.50e-04 | train loss 0.6929 | val loss 0.6929 acc 50.5252 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   32 | lr 2.50e-04 | train loss 0.6929 | val loss 0.6929 acc 50.6160 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   33 | lr 2.50e-04 | train loss 0.6928 | val loss 0.6929 acc 50.8289 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   34 | lr 2.50e-04 | train loss 0.6929 | val loss 0.6929 acc 50.9171 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   35 | lr 2.50e-04 | train loss 0.6929 | val loss 0.6929 acc 51.0797 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   36 | lr 2.50e-04 | train loss 0.6928 | val loss 0.6929 acc 51.4547 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   37 | lr 1.25e-04 | train loss 0.6928 | val loss 0.6929 acc 51.4217 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   38 | lr 1.25e-04 | train loss 0.6929 | val loss 0.6929 acc 51.2057 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   39 | lr 1.25e-04 | train loss 0.6929 | val loss 0.6929 acc 51.4371 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   40 | lr 1.25e-04 | train loss 0.6928 | val loss 0.6929 acc 50.9558 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   41 | lr 1.25e-04 | train loss 0.6928 | val loss 0.6929 acc 50.5571 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   42 | lr 1.25e-04 | train loss 0.6928 | val loss 0.6929 acc 50.6351 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   43 | lr 1.25e-04 | train loss 0.6928 | val loss 0.6929 acc 50.7567 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   44 | lr 1.25e-04 | train loss 0.6928 | val loss 0.6929 acc 50.6705 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   45 | lr 1.25e-04 | train loss 0.6928 | val loss 0.6929 acc 50.7034 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   46 | lr 1.25e-04 | train loss 0.6928 | val loss 0.6929 acc 50.8994 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   47 | lr 1.25e-04 | train loss 0.6928 | val loss 0.6929 acc 50.8435 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   48 | lr 1.25e-04 | train loss 0.6928 | val loss 0.6929 acc 50.9145 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   49 | lr 1.25e-04 | train loss 0.6928 | val loss 0.6929 acc 51.1381 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   50 | lr 1.25e-04 | train loss 0.6928 | val loss 0.6929 acc 51.3682 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   51 | lr 1.25e-04 | train loss 0.6928 | val loss 0.6928 acc 51.0582 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   52 | lr 1.25e-04 | train loss 0.6928 | val loss 0.6928 acc 51.5170 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   53 | lr 1.25e-04 | train loss 0.6928 | val loss 0.6928 acc 51.2575 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   54 | lr 6.25e-05 | train loss 0.6928 | val loss 0.6928 acc 51.0982 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   55 | lr 6.25e-05 | train loss 0.6928 | val loss 0.6928 acc 51.3100 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   56 | lr 6.25e-05 | train loss 0.6928 | val loss 0.6928 acc 51.1869 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   57 | lr 6.25e-05 | train loss 0.6927 | val loss 0.6928 acc 51.0531 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   58 | lr 6.25e-05 | train loss 0.6928 | val loss 0.6928 acc 51.0054 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   59 | lr 6.25e-05 | train loss 0.6928 | val loss 0.6928 acc 51.1498 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   60 | lr 6.25e-05 | train loss 0.6928 | val loss 0.6928 acc 51.1040 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   61 | lr 6.25e-05 | train loss 0.6927 | val loss 0.6928 acc 50.8541 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   62 | lr 6.25e-05 | train loss 0.6928 | val loss 0.6928 acc 50.7853 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   63 | lr 6.25e-05 | train loss 0.6928 | val loss 0.6928 acc 50.7668 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   64 | lr 6.25e-05 | train loss 0.6928 | val loss 0.6928 acc 50.9381 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   65 | lr 3.13e-05 | train loss 0.6927 | val loss 0.6928 acc 50.9775 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   66 | lr 3.13e-05 | train loss 0.6927 | val loss 0.6928 acc 50.9909 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   67 | lr 3.13e-05 | train loss 0.6927 | val loss 0.6928 acc 50.8618 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   68 | lr 3.13e-05 | train loss 0.6928 | val loss 0.6928 acc 50.9056 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   69 | lr 3.13e-05 | train loss 0.6927 | val loss 0.6928 acc 50.9306 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   70 | lr 3.13e-05 | train loss 0.6928 | val loss 0.6928 acc 51.0372 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   71 | lr 3.13e-05 | train loss 0.6927 | val loss 0.6928 acc 51.0450 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   72 | lr 3.13e-05 | train loss 0.6928 | val loss 0.6928 acc 51.0011 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   73 | lr 3.13e-05 | train loss 0.6928 | val loss 0.6928 acc 50.9665 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   74 | lr 3.13e-05 | train loss 0.6927 | val loss 0.6928 acc 50.9911 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   75 | lr 3.13e-05 | train loss 0.6927 | val loss 0.6928 acc 50.9626 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   76 | lr 1.56e-05 | train loss 0.6927 | val loss 0.6928 acc 50.9734 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   77 | lr 1.56e-05 | train loss 0.6927 | val loss 0.6928 acc 50.9524 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   78 | lr 1.56e-05 | train loss 0.6927 | val loss 0.6928 acc 50.9491 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   79 | lr 1.56e-05 | train loss 0.6927 | val loss 0.6928 acc 51.0244 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   80 | lr 1.56e-05 | train loss 0.6927 | val loss 0.6928 acc 51.0561 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   81 | lr 1.56e-05 | train loss 0.6927 | val loss 0.6928 acc 51.1224 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   82 | lr 1.56e-05 | train loss 0.6927 | val loss 0.6928 acc 51.1316 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   83 | lr 1.56e-05 | train loss 0.6927 | val loss 0.6928 acc 51.1195 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   84 | lr 1.56e-05 | train loss 0.6927 | val loss 0.6928 acc 51.1133 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   85 | lr 1.56e-05 | train loss 0.6928 | val loss 0.6928 acc 51.0836 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   86 | lr 1.56e-05 | train loss 0.6928 | val loss 0.6928 acc 51.0495 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   87 | lr 1.56e-05 | train loss 0.6927 | val loss 0.6928 acc 51.0929 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   88 | lr 1.56e-05 | train loss 0.6928 | val loss 0.6928 acc 51.1168 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   89 | lr 1.56e-05 | train loss 0.6927 | val loss 0.6928 acc 51.1131 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   90 | lr 1.56e-05 | train loss 0.6927 | val loss 0.6928 acc 51.1636 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   91 | lr 1.56e-05 | train loss 0.6927 | val loss 0.6928 acc 51.1475 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   92 | lr 7.81e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1579 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   93 | lr 7.81e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1588 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   94 | lr 7.81e-06 | train loss 0.6928 | val loss 0.6928 acc 51.1428 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   95 | lr 7.81e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1311 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   96 | lr 7.81e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1266 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   97 | lr 7.81e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1272 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   98 | lr 7.81e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1389 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep   99 | lr 7.81e-06 | train loss 0.6928 | val loss 0.6928 acc 51.1627 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  100 | lr 7.81e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1693 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  101 | lr 7.81e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1576 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  102 | lr 7.81e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1216 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  103 | lr 3.91e-06 | train loss 0.6928 | val loss 0.6928 acc 51.1056 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  104 | lr 3.91e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1205 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  105 | lr 3.91e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1139 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  106 | lr 3.91e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1238 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  107 | lr 3.91e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1106 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  108 | lr 3.91e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1287 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  109 | lr 3.91e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1200 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  110 | lr 3.91e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1241 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  111 | lr 3.91e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1345 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  112 | lr 3.91e-06 | train loss 0.6928 | val loss 0.6928 acc 51.1410 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  113 | lr 3.91e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1453 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  114 | lr 1.95e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1490 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  115 | lr 1.95e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1468 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  116 | lr 1.95e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1447 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  117 | lr 1.95e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1468 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  118 | lr 1.95e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1460 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  119 | lr 1.95e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1473 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  120 | lr 1.95e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1468 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  121 | lr 1.95e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1496 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  122 | lr 1.95e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1507 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  123 | lr 1.95e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1489 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+ep  124 | lr 1.95e-06 | train loss 0.6927 | val loss 0.6928 acc 51.1483 | best@11 test acc 51.9254 rmse 0.7053 | 0.2s c=1.000
+lr < min_lr: stopping
+FINAL PATTERN hyperbolic_c1 n=128 | best epoch 11 | val acc 51.7896 | test acc 51.9254 | test rmse 0.7053 | 150s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/PATTERN/runs/graph/PATTERN/PATTERN_hyperbolic_c1_L1_n128_seed0.json
+=== 2026-12-17 16:14:05 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/graph_transformer.py --dataset PATTERN --mode hyperbolic --c 1.0 --n_train 128 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/PATTERN/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=PATTERN | n_train=128 -> l_n formula=1 | n_layers used=1
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=28,386
+epochs=500 bs=32 lr=0.0005 wd=0.0 sched=plateau | device=cuda
+================================================================================
+node types=3 edge types=1 classes/out=2 pe_dim=2 full_graph=False edge_bias=True
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/PATTERN/runs/graph/PATTERN/PATTERN_hyperbolic_c1_L1_n128_seed0 already finished, nothing to do
+FINAL PATTERN hyperbolic_c1 n=128 | best epoch 11 | val acc 51.7896 | test acc 51.9254 | test rmse 0.7053 | 150s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/PATTERN/runs/graph/PATTERN/PATTERN_hyperbolic_c1_L1_n128_seed0.json

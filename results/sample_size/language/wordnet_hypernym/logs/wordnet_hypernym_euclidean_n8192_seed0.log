@@ -1,0 +1,30 @@
+=== 2026-12-16 17:07:42 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/language_transformer.py --dataset wordnet_hypernym --mode euclidean --n_train 8192 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=euclidean dataset=wordnet_hypernym | n_train=8192 -> l_n formula=4 | n_layers used=4
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dot norm_first=False | params=943,618
+epochs=30 bs=256 lr=0.0005 wd=0.01 sched=cosine | device=cuda
+================================================================================
+task=pair | vocab=13066 | classes=2 | max_len=96 | pool=cls | val=5000 test=20000
+min_steps 2000: epochs 30 -> 63, evaluating every 3 epochs
+ep    3 | lr 4.99e-04 | train loss 0.3757 | val loss 0.3131 acc 87.5200 | best@3 test acc 87.9300 rmse 0.4282 | 0.5s
+ep    6 | lr 4.92e-04 | train loss 0.1778 | val loss 0.3512 acc 88.5200 | best@6 test acc 89.2200 rmse 0.4244 | 0.5s
+ep    9 | lr 4.80e-04 | train loss 0.0963 | val loss 0.3735 acc 89.3000 | best@9 test acc 90.4650 rmse 0.4047 | 0.5s
+ep   12 | lr 4.62e-04 | train loss 0.0375 | val loss 0.4640 acc 89.7000 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   15 | lr 4.40e-04 | train loss 0.0180 | val loss 0.5769 acc 88.3000 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   18 | lr 4.13e-04 | train loss 0.0105 | val loss 0.6045 acc 89.0600 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   21 | lr 3.82e-04 | train loss 0.0053 | val loss 0.6579 acc 89.4600 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   24 | lr 3.49e-04 | train loss 0.0048 | val loss 0.7031 acc 89.4000 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   27 | lr 3.13e-04 | train loss 0.0017 | val loss 0.7291 acc 89.4400 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   30 | lr 2.75e-04 | train loss 0.0033 | val loss 0.7424 acc 89.6400 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   33 | lr 2.37e-04 | train loss 0.0030 | val loss 0.7763 acc 89.2800 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   36 | lr 2.00e-04 | train loss 0.0003 | val loss 0.8133 acc 88.7400 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   39 | lr 1.63e-04 | train loss 0.0006 | val loss 0.7835 acc 89.0800 | best@12 test acc 90.7050 rmse 0.4132 | 0.6s
+ep   42 | lr 1.29e-04 | train loss 0.0008 | val loss 0.8148 acc 89.4400 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   45 | lr 9.70e-05 | train loss 0.0002 | val loss 0.8087 acc 89.1800 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   48 | lr 6.88e-05 | train loss 0.0002 | val loss 0.8248 acc 89.0800 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   51 | lr 4.48e-05 | train loss 0.0002 | val loss 0.8294 acc 89.0800 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   54 | lr 2.55e-05 | train loss 0.0002 | val loss 0.8201 acc 89.1800 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   57 | lr 1.15e-05 | train loss 0.0002 | val loss 0.8302 acc 89.1600 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   60 | lr 2.88e-06 | train loss 0.0002 | val loss 0.8244 acc 89.1800 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+ep   63 | lr 0.00e+00 | train loss 0.0002 | val loss 0.8250 acc 89.1800 | best@12 test acc 90.7050 rmse 0.4132 | 0.5s
+FINAL wordnet_hypernym euclidean n=8192 | best epoch 12 | val acc 89.70 | test acc 90.70 (macro-F1 90.68) | test rmse 0.4132 | 43s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs/language/wordnet_hypernym/wordnet_hypernym_euclidean_L4_n8192_seed0.json
