@@ -106,3 +106,12 @@ ep   98 | lr 1.09e-06 | train loss 0.8634 | val loss 1.1260 acc 61.6400 | best@9
 ep   99 | lr 2.73e-07 | train loss 0.8683 | val loss 1.1260 acc 61.6000 | best@95 test acc 61.4500 rmse 0.7230 | 1.1s
 ep  100 | lr 0.00e+00 | train loss 0.8723 | val loss 1.1260 acc 61.6000 | best@95 test acc 61.4500 rmse 0.7230 | 1.0s
 FINAL CIFAR10 euclidean n=8192 | best epoch 95 | val acc 61.66 | test acc 61.45 | test rmse 0.7230 | 177s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/CIFAR10/runs/vision/CIFAR10/CIFAR10_euclidean_L4_n8192_seed0.json
+=== 2026-12-19 21:03:00 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/vision_transformer.py --dataset CIFAR10 --mode euclidean --n_train 8192 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/CIFAR10/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=euclidean dataset=CIFAR10 | n_train=8192 -> l_n formula=4 | n_layers used=4
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dot norm_first=False | params=109,002
+epochs=100 bs=128 lr=0.001 wd=0.05 sched=cosine | device=cuda
+================================================================================
+patch=4 -> 64 tokens (+CLS) | augment=True | pool=cls | val=5000 test=10000
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/CIFAR10/runs/vision/CIFAR10/CIFAR10_euclidean_L4_n8192_seed0 already finished, nothing to do
+FINAL CIFAR10 euclidean n=8192 | best epoch 95 | val acc 61.66 | test acc 61.45 | test rmse 0.7230 | 177s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/CIFAR10/runs/vision/CIFAR10/CIFAR10_euclidean_L4_n8192_seed0.json

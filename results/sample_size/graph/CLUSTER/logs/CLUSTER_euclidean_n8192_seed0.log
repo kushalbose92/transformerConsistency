@@ -298,3 +298,12 @@ ep  290 | lr 1.95e-06 | train loss 0.7156 | val loss 0.7634 acc 72.1506 | best@2
 ep  291 | lr 1.95e-06 | train loss 0.7159 | val loss 0.7633 acc 72.2046 | best@252 test acc 72.3938 rmse 0.6100 | 3.7s
 lr < min_lr: stopping
 FINAL CLUSTER euclidean n=8192 | best epoch 252 | val acc 72.2178 | test acc 72.3938 | test rmse 0.6100 | 1194s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/CLUSTER/runs/graph/CLUSTER/CLUSTER_euclidean_L4_n8192_seed0.json
+=== 2026-12-20 09:09:25 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/graph_transformer.py --dataset CLUSTER --mode euclidean --n_train 8192 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/CLUSTER/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=euclidean dataset=CLUSTER | n_train=8192 -> l_n formula=4 | n_layers used=4
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dot norm_first=False | params=104,354
+epochs=500 bs=32 lr=0.0005 wd=0.0 sched=plateau | device=cuda
+================================================================================
+node types=7 edge types=1 classes/out=6 pe_dim=2 full_graph=False edge_bias=True
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/CLUSTER/runs/graph/CLUSTER/CLUSTER_euclidean_L4_n8192_seed0 already finished, nothing to do
+FINAL CLUSTER euclidean n=8192 | best epoch 252 | val acc 72.2178 | test acc 72.3938 | test rmse 0.6100 | 1194s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/CLUSTER/runs/graph/CLUSTER/CLUSTER_euclidean_L4_n8192_seed0.json

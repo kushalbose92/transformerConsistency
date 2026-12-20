@@ -390,3 +390,12 @@ ep  382 | lr 1.95e-06 | train loss 0.8575 | val loss 0.8862 acc 67.3936 | best@3
 ep  383 | lr 1.95e-06 | train loss 0.8573 | val loss 0.8862 acc 67.4192 | best@373 test acc 67.7642 rmse 0.6528 | 12.7s c=10.000
 lr < min_lr: stopping
 FINAL CLUSTER hyperbolic_c10 n=4096 | best epoch 373 | val acc 67.4241 | test acc 67.7642 | test rmse 0.6528 | 5108s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/CLUSTER/runs/graph/CLUSTER/CLUSTER_hyperbolic_c10_L3_n4096_seed0.json
+=== 2026-12-20 09:09:21 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/graph_transformer.py --dataset CLUSTER --mode hyperbolic --c 10.0 --n_train 4096 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/CLUSTER/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=CLUSTER | n_train=4096 -> l_n formula=3 | n_layers used=3
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=79,150
+epochs=500 bs=32 lr=0.0005 wd=0.0 sched=plateau | device=cuda
+================================================================================
+node types=7 edge types=1 classes/out=6 pe_dim=2 full_graph=False edge_bias=True
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/CLUSTER/runs/graph/CLUSTER/CLUSTER_hyperbolic_c10_L3_n4096_seed0 already finished, nothing to do
+FINAL CLUSTER hyperbolic_c10 n=4096 | best epoch 373 | val acc 67.4241 | test acc 67.7642 | test rmse 0.6528 | 5108s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/CLUSTER/runs/graph/CLUSTER/CLUSTER_hyperbolic_c10_L3_n4096_seed0.json

@@ -21,3 +21,12 @@ ep   13 | lr 2.48e-05 | train loss 0.0141 | val loss 0.4551 acc 90.1600 | best@1
 ep   14 | lr 6.27e-06 | train loss 0.0135 | val loss 0.4540 acc 90.1200 | best@13 test acc 90.3115 rmse 0.3802 | 45.6s c=1.000
 ep   15 | lr 0.00e+00 | train loss 0.0132 | val loss 0.4543 acc 90.1000 | best@13 test acc 90.3115 rmse 0.3802 | 44.6s c=1.000
 FINAL dbpedia_l3 hyperbolic_c1 n=32768 | best epoch 13 | val acc 90.16 | test acc 90.31 (macro-F1 88.57) | test rmse 0.3802 | 976s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/dbpedia_l3/runs/language/dbpedia_l3/dbpedia_l3_hyperbolic_c1_L5_n32768_seed0.json
+=== 2026-12-20 00:26:49 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/language_transformer.py --dataset dbpedia_l3 --mode hyperbolic --c 1.0 --n_train 32768 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/language/dbpedia_l3/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=dbpedia_l3 | n_train=32768 -> l_n formula=5 | n_layers used=5
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=2,068,655
+epochs=15 bs=128 lr=0.0005 wd=0.01 sched=cosine | device=cuda
+================================================================================
+task=single | vocab=30000 | classes=219 | max_len=128 | pool=cls | val=5000 test=60794
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/language/dbpedia_l3/runs/language/dbpedia_l3/dbpedia_l3_hyperbolic_c1_L5_n32768_seed0 already finished, nothing to do
+FINAL dbpedia_l3 hyperbolic_c1 n=32768 | best epoch 13 | val acc 90.16 | test acc 90.31 (macro-F1 88.57) | test rmse 0.3802 | 976s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/dbpedia_l3/runs/language/dbpedia_l3/dbpedia_l3_hyperbolic_c1_L5_n32768_seed0.json

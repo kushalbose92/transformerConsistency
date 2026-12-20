@@ -106,3 +106,12 @@ ep   98 | lr 1.09e-06 | train loss 0.9272 | val loss 1.0762 acc 62.3800 | best@9
 ep   99 | lr 2.73e-07 | train loss 0.9364 | val loss 1.0761 acc 62.4000 | best@94 test acc 61.7900 rmse 0.7152 | 9.0s c=1.000
 ep  100 | lr 0.00e+00 | train loss 0.9258 | val loss 1.0760 acc 62.4400 | best@94 test acc 61.7900 rmse 0.7152 | 8.9s c=1.000
 FINAL CIFAR10 hyperbolic_c1 n=8192 | best epoch 94 | val acc 62.54 | test acc 61.79 | test rmse 0.7152 | 1225s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/CIFAR10/runs/vision/CIFAR10/CIFAR10_hyperbolic_c1_L4_n8192_seed0.json
+=== 2026-12-19 21:03:11 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/vision_transformer.py --dataset CIFAR10 --mode hyperbolic --c 1.0 --n_train 8192 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/CIFAR10/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=CIFAR10 | n_train=8192 -> l_n formula=4 | n_layers used=4
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=109,018
+epochs=100 bs=128 lr=0.001 wd=0.05 sched=cosine | device=cuda
+================================================================================
+patch=4 -> 64 tokens (+CLS) | augment=True | pool=cls | val=5000 test=10000
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/CIFAR10/runs/vision/CIFAR10/CIFAR10_hyperbolic_c1_L4_n8192_seed0 already finished, nothing to do
+FINAL CIFAR10 hyperbolic_c1 n=8192 | best epoch 94 | val acc 62.54 | test acc 61.79 | test rmse 0.7152 | 1225s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/CIFAR10/runs/vision/CIFAR10/CIFAR10_hyperbolic_c1_L4_n8192_seed0.json

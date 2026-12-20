@@ -36,3 +36,12 @@ ep   28 | lr 5.84e-06 | train loss 0.0000 | val loss 0.6787 acc 93.6200 | best@3
 ep   29 | lr 1.47e-06 | train loss 0.0000 | val loss 0.6802 acc 93.6000 | best@3 test acc 94.0400 rmse 0.2996 | 112.1s c=1.000
 ep   30 | lr 0.00e+00 | train loss 0.0000 | val loss 0.6799 acc 93.6400 | best@3 test acc 94.0400 rmse 0.2996 | 110.8s c=1.000
 FINAL wordnet_hypernym hyperbolic_c1 n=131072 | best epoch 3 | val acc 94.08 | test acc 94.04 (macro-F1 94.04) | test rmse 0.2996 | 3406s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs/language/wordnet_hypernym/wordnet_hypernym_hyperbolic_c1_L6_n131072_seed0.json
+=== 2026-12-19 17:20:48 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/language_transformer.py --dataset wordnet_hypernym --mode hyperbolic --c 1.0 --n_train 131072 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=wordnet_hypernym | n_train=131072 -> l_n formula=6 | n_layers used=6
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=2,077,850
+epochs=30 bs=256 lr=0.0005 wd=0.01 sched=cosine | device=cuda
+================================================================================
+task=pair | vocab=30000 | classes=2 | max_len=96 | pool=cls | val=5000 test=20000
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs/language/wordnet_hypernym/wordnet_hypernym_hyperbolic_c1_L6_n131072_seed0 already finished, nothing to do
+FINAL wordnet_hypernym hyperbolic_c1 n=131072 | best epoch 3 | val acc 94.08 | test acc 94.04 (macro-F1 94.04) | test rmse 0.2996 | 3406s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs/language/wordnet_hypernym/wordnet_hypernym_hyperbolic_c1_L6_n131072_seed0.json

@@ -36,3 +36,12 @@ ep   28 | lr 5.84e-06 | train loss 0.0003 | val loss 0.6552 acc 92.3400 | best@3
 ep   29 | lr 1.47e-06 | train loss 0.0003 | val loss 0.6570 acc 92.3800 | best@3 test acc 93.5500 rmse 0.3134 | 4.9s
 ep   30 | lr 0.00e+00 | train loss 0.0004 | val loss 0.6574 acc 92.3800 | best@3 test acc 93.5500 rmse 0.3134 | 5.0s
 FINAL wordnet_hypernym euclidean n=65536 | best epoch 3 | val acc 93.80 | test acc 93.55 (macro-F1 93.55) | test rmse 0.3134 | 159s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs/language/wordnet_hypernym/wordnet_hypernym_euclidean_L5_n65536_seed0.json
+=== 2026-12-19 17:19:34 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/language_transformer.py --dataset wordnet_hypernym --mode euclidean --n_train 65536 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=euclidean dataset=wordnet_hypernym | n_train=65536 -> l_n formula=5 | n_layers used=5
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dot norm_first=False | params=2,052,610
+epochs=30 bs=256 lr=0.0005 wd=0.01 sched=cosine | device=cuda
+================================================================================
+task=pair | vocab=30000 | classes=2 | max_len=96 | pool=cls | val=5000 test=20000
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs/language/wordnet_hypernym/wordnet_hypernym_euclidean_L5_n65536_seed0 already finished, nothing to do
+FINAL wordnet_hypernym euclidean n=65536 | best epoch 3 | val acc 93.80 | test acc 93.55 (macro-F1 93.55) | test rmse 0.3134 | 159s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs/language/wordnet_hypernym/wordnet_hypernym_euclidean_L5_n65536_seed0.json
