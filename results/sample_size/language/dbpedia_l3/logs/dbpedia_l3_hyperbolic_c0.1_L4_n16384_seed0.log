@@ -1,0 +1,10 @@
+=== 2026-12-28 17:09:00 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/language_transformer.py --dataset dbpedia_l3 --mode hyperbolic --c 0.1 --n_train 16384 --n_layers 4 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/language/dbpedia_l3/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=dbpedia_l3 | n_train=16384 -> l_n formula=4 | n_layers used=4
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=2,043,435
+epochs=15 bs=128 lr=0.0005 wd=0.01 sched=cosine | device=cuda
+================================================================================
+task=single | vocab=30000 | classes=219 | max_len=128 | pool=cls | val=5000 test=60794
+min_steps 2000: epochs 15 -> 16, evaluating every 2 epochs
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/language/dbpedia_l3/runs/language/dbpedia_l3/dbpedia_l3_hyperbolic_c0.1_L4_n16384_seed0 already finished, nothing to do
+FINAL dbpedia_l3 hyperbolic_c0.1 n=16384 | best epoch 14 | val acc 84.22 | test acc 84.18 (macro-F1 75.55) | test rmse 0.4881 | 445s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/dbpedia_l3/runs/language/dbpedia_l3/dbpedia_l3_hyperbolic_c0.1_L4_n16384_seed0.json

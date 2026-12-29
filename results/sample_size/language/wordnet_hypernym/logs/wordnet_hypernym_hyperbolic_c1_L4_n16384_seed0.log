@@ -1,0 +1,10 @@
+=== 2026-12-28 16:58:19 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/language_transformer.py --dataset wordnet_hypernym --mode hyperbolic --c 1.0 --n_train 16384 --n_layers 4 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=wordnet_hypernym | n_train=16384 -> l_n formula=4 | n_layers used=4
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=1,447,698
+epochs=30 bs=256 lr=0.0005 wd=0.01 sched=cosine | device=cuda
+================================================================================
+task=pair | vocab=20942 | classes=2 | max_len=96 | pool=cls | val=5000 test=20000
+min_steps 2000: epochs 30 -> 32, evaluating every 2 epochs
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs/language/wordnet_hypernym/wordnet_hypernym_hyperbolic_c1_L4_n16384_seed0 already finished, nothing to do
+FINAL wordnet_hypernym hyperbolic_c1 n=16384 | best epoch 8 | val acc 90.68 | test acc 90.69 (macro-F1 90.67) | test rmse 0.4141 | 326s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs/language/wordnet_hypernym/wordnet_hypernym_hyperbolic_c1_L4_n16384_seed0.json

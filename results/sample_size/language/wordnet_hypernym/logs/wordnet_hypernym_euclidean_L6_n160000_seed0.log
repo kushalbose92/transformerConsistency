@@ -1,0 +1,9 @@
+=== 2026-12-28 18:51:52 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/language_transformer.py --dataset wordnet_hypernym --mode euclidean --n_train 160000 --n_layers 6 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=euclidean dataset=wordnet_hypernym | n_train=160000 -> l_n formula=6 | n_layers used=6
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dot norm_first=False | params=2,077,826
+epochs=30 bs=256 lr=0.0005 wd=0.01 sched=cosine | device=cuda
+================================================================================
+task=pair | vocab=30000 | classes=2 | max_len=96 | pool=cls | val=5000 test=20000
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs/language/wordnet_hypernym/wordnet_hypernym_euclidean_L6_n160000_seed0 already finished, nothing to do
+FINAL wordnet_hypernym euclidean n=160000 | best epoch 3 | val acc 94.46 | test acc 94.58 (macro-F1 94.58) | test rmse 0.2880 | 503s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs/language/wordnet_hypernym/wordnet_hypernym_euclidean_L6_n160000_seed0.json

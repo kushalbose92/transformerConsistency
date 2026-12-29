@@ -1,0 +1,38 @@
+=== 2026-12-28 16:58:40 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/language_transformer.py --dataset wordnet_hypernym --mode hyperbolic --c 0.001 --n_train 32768 --n_layers 5 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=wordnet_hypernym | n_train=32768 -> l_n formula=5 | n_layers used=5
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=2,052,630
+epochs=30 bs=256 lr=0.0005 wd=0.01 sched=cosine | device=cuda
+================================================================================
+task=pair | vocab=30000 | classes=2 | max_len=96 | pool=cls | val=5000 test=20000
+ep    1 | lr 5.00e-04 | train loss 0.5937 | val loss 0.3054 acc 86.8000 | best@1 test acc 86.9400 rmse 0.4294 | 29.5s c=0.001
+ep    2 | lr 4.99e-04 | train loss 0.2679 | val loss 0.2563 acc 89.7800 | best@2 test acc 89.6700 rmse 0.3864 | 29.4s c=0.001
+ep    3 | lr 4.94e-04 | train loss 0.1645 | val loss 0.2408 acc 91.8400 | best@3 test acc 92.0350 rmse 0.3551 | 24.7s c=0.001
+ep    4 | lr 4.87e-04 | train loss 0.0994 | val loss 0.3055 acc 90.9600 | best@3 test acc 92.0350 rmse 0.3551 | 28.5s c=0.001
+ep    5 | lr 4.77e-04 | train loss 0.0558 | val loss 0.3295 acc 91.4800 | best@3 test acc 92.0350 rmse 0.3551 | 29.4s c=0.001
+ep    6 | lr 4.64e-04 | train loss 0.0302 | val loss 0.4693 acc 88.9800 | best@3 test acc 92.0350 rmse 0.3551 | 27.4s c=0.001
+ep    7 | lr 4.49e-04 | train loss 0.0190 | val loss 0.4699 acc 90.4400 | best@3 test acc 92.0350 rmse 0.3551 | 29.7s c=0.001
+ep    8 | lr 4.31e-04 | train loss 0.0089 | val loss 0.5023 acc 91.1400 | best@3 test acc 92.0350 rmse 0.3551 | 31.9s c=0.001
+ep    9 | lr 4.12e-04 | train loss 0.0062 | val loss 0.6607 acc 89.3600 | best@3 test acc 92.0350 rmse 0.3551 | 31.6s c=0.001
+ep   10 | lr 3.90e-04 | train loss 0.0060 | val loss 0.5646 acc 91.0000 | best@3 test acc 92.0350 rmse 0.3551 | 28.9s c=0.001
+ep   11 | lr 3.67e-04 | train loss 0.0027 | val loss 0.6512 acc 90.9800 | best@3 test acc 92.0350 rmse 0.3551 | 26.0s c=0.001
+ep   12 | lr 3.43e-04 | train loss 0.0027 | val loss 0.6412 acc 90.9600 | best@3 test acc 92.0350 rmse 0.3551 | 24.5s c=0.001
+ep   13 | lr 3.17e-04 | train loss 0.0021 | val loss 0.6661 acc 90.9600 | best@3 test acc 92.0350 rmse 0.3551 | 28.9s c=0.001
+ep   14 | lr 2.90e-04 | train loss 0.0010 | val loss 0.7056 acc 90.8800 | best@3 test acc 92.0350 rmse 0.3551 | 27.6s c=0.001
+ep   15 | lr 2.64e-04 | train loss 0.0007 | val loss 0.7272 acc 90.7400 | best@3 test acc 92.0350 rmse 0.3551 | 28.9s c=0.001
+ep   16 | lr 2.36e-04 | train loss 0.0010 | val loss 0.7378 acc 90.6400 | best@3 test acc 92.0350 rmse 0.3551 | 32.3s c=0.001
+ep   17 | lr 2.10e-04 | train loss 0.0005 | val loss 0.7810 acc 90.2000 | best@3 test acc 92.0350 rmse 0.3551 | 28.8s c=0.001
+ep   18 | lr 1.83e-04 | train loss 0.0007 | val loss 0.7413 acc 90.8600 | best@3 test acc 92.0350 rmse 0.3551 | 28.8s c=0.001
+ep   19 | lr 1.57e-04 | train loss 0.0004 | val loss 0.7468 acc 90.8600 | best@3 test acc 92.0350 rmse 0.3551 | 31.7s c=0.001
+ep   20 | lr 1.33e-04 | train loss 0.0004 | val loss 0.7545 acc 90.9000 | best@3 test acc 92.0350 rmse 0.3551 | 29.0s c=0.001
+ep   21 | lr 1.10e-04 | train loss 0.0004 | val loss 0.7629 acc 90.8800 | best@3 test acc 92.0350 rmse 0.3551 | 29.2s c=0.001
+ep   22 | lr 8.82e-05 | train loss 0.0004 | val loss 0.7658 acc 90.9600 | best@3 test acc 92.0350 rmse 0.3551 | 32.6s c=0.001
+ep   23 | lr 6.85e-05 | train loss 0.0003 | val loss 0.7661 acc 90.9200 | best@3 test acc 92.0350 rmse 0.3551 | 29.4s c=0.001
+ep   24 | lr 5.10e-05 | train loss 0.0004 | val loss 0.7679 acc 90.9200 | best@3 test acc 92.0350 rmse 0.3551 | 32.0s c=0.001
+ep   25 | lr 3.58e-05 | train loss 0.0004 | val loss 0.7717 acc 91.0000 | best@3 test acc 92.0350 rmse 0.3551 | 28.2s c=0.001
+ep   26 | lr 2.31e-05 | train loss 0.0003 | val loss 0.7724 acc 90.9600 | best@3 test acc 92.0350 rmse 0.3551 | 27.8s c=0.001
+ep   27 | lr 1.31e-05 | train loss 0.0004 | val loss 0.7729 acc 90.9600 | best@3 test acc 92.0350 rmse 0.3551 | 24.5s c=0.001
+ep   28 | lr 5.84e-06 | train loss 0.0003 | val loss 0.7730 acc 90.9600 | best@3 test acc 92.0350 rmse 0.3551 | 24.7s c=0.001
+ep   29 | lr 1.47e-06 | train loss 0.0004 | val loss 0.7733 acc 90.9600 | best@3 test acc 92.0350 rmse 0.3551 | 30.0s c=0.001
+ep   30 | lr 0.00e+00 | train loss 0.0003 | val loss 0.7734 acc 90.9600 | best@3 test acc 92.0350 rmse 0.3551 | 29.5s c=0.001
+FINAL wordnet_hypernym hyperbolic_c0.001 n=32768 | best epoch 3 | val acc 91.84 | test acc 92.03 (macro-F1 92.03) | test rmse 0.3551 | 915s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/wordnet_hypernym/runs/language/wordnet_hypernym/wordnet_hypernym_hyperbolic_c0.001_L5_n32768_seed0.json

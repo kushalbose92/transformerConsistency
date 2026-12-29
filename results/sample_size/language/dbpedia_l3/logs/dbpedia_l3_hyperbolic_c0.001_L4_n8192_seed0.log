@@ -1,0 +1,20 @@
+=== 2026-12-28 16:51:31 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/language_transformer.py --dataset dbpedia_l3 --mode hyperbolic --c 0.001 --n_train 8192 --n_layers 4 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/language/dbpedia_l3/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=dbpedia_l3 | n_train=8192 -> l_n formula=4 | n_layers used=4
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=1,960,875
+epochs=15 bs=128 lr=0.0005 wd=0.01 sched=cosine | device=cuda
+================================================================================
+task=single | vocab=28710 | classes=219 | max_len=128 | pool=cls | val=5000 test=60794
+min_steps 2000: epochs 15 -> 32, evaluating every 3 epochs
+ep    3 | lr 4.95e-04 | train loss 4.9170 | val loss 4.6931 acc 7.5200 | best@3 test acc 7.8379 rmse 0.9920 | 8.7s c=0.001
+ep    6 | lr 4.69e-04 | train loss 3.4344 | val loss 3.4075 acc 38.0000 | best@6 test acc 37.9840 rmse 0.9493 | 8.7s c=0.001
+ep    9 | lr 4.22e-04 | train loss 2.0587 | val loss 2.3715 acc 57.0600 | best@9 test acc 57.4629 rmse 0.8352 | 8.7s c=0.001
+ep   12 | lr 3.60e-04 | train loss 1.1406 | val loss 1.7712 acc 66.8000 | best@12 test acc 66.6480 rmse 0.7287 | 8.8s c=0.001
+ep   15 | lr 2.88e-04 | train loss 0.6047 | val loss 1.4218 acc 72.7400 | best@15 test acc 72.0120 rmse 0.6544 | 9.6s c=0.001
+ep   18 | lr 2.12e-04 | train loss 0.3303 | val loss 1.2455 acc 75.0600 | best@18 test acc 74.2211 rmse 0.6145 | 9.3s c=0.001
+ep   21 | lr 1.40e-04 | train loss 0.1991 | val loss 1.1589 acc 76.6400 | best@21 test acc 75.4844 rmse 0.5927 | 8.9s c=0.001
+ep   24 | lr 7.78e-05 | train loss 0.1402 | val loss 1.1190 acc 76.9800 | best@24 test acc 75.9927 rmse 0.5829 | 9.3s c=0.001
+ep   27 | lr 3.14e-05 | train loss 0.1131 | val loss 1.1010 acc 77.0000 | best@27 test acc 76.1720 rmse 0.5782 | 9.5s c=0.001
+ep   30 | lr 5.12e-06 | train loss 0.1069 | val loss 1.0953 acc 77.3000 | best@30 test acc 76.3529 rmse 0.5766 | 9.2s c=0.001
+ep   32 | lr 0.00e+00 | train loss 0.1053 | val loss 1.0945 acc 77.3200 | best@32 test acc 76.3579 rmse 0.5764 | 9.2s c=0.001
+FINAL dbpedia_l3 hyperbolic_c0.001 n=8192 | best epoch 32 | val acc 77.32 | test acc 76.36 (macro-F1 66.21) | test rmse 0.5764 | 524s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/dbpedia_l3/runs/language/dbpedia_l3/dbpedia_l3_hyperbolic_c0.001_L4_n8192_seed0.json
