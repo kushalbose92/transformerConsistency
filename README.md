@@ -236,22 +236,45 @@ Output per dataset, in `results/sample_size/<modality>/<dataset>/`:
 (y-axis: excess risk = test RMSE), plus `runs/` (per-run JSON and `best.pt`) and `logs/`.
 The table and plot are refreshed after every training size, so partial results can be viewed while the job runs.
 
-### Results of the earlier sweep (seed 0, l_n depth, largest power-of-2 size; c = 0.001 not yet included)
+### Results (seed 0, full training set)
 
-All 412 runs finished (graph 156, vision 120, language 136). Test RMSE (lower is better), with
-accuracy, or MAE for ZINC, in brackets:
+All runs of both depth regimes finished. Test RMSE (lower is better, best per row in bold), with accuracy, or MAE
+for ZINC, in brackets. TR = Euclidean, MR = hyperbolic with curvature c.
 
-| dataset (n) | Euclidean | hyperbolic c = 0.1 | hyperbolic c = 1 | hyperbolic c = 10 |
-|---|---|---|---|---|
-| ZINC (8192) | 0.934 (MAE 0.38) | **0.853** (MAE 0.36) | 0.942 (MAE 0.38) | 1.050 (MAE 0.42) |
-| PATTERN (8192) | 0.441 (86.4) | 0.446 (86.2) | **0.437** (86.6) | 0.462 (85.0) |
-| CLUSTER (8192) | **0.610** (72.4) | 0.612 (72.2) | 0.617 (71.6) | 0.610 (72.3) |
-| MNIST (32768) | **0.164** (98.4) | 0.175 (98.2) | 0.181 (98.0) | 0.203 (97.3) |
-| CIFAR10 (32768) | 0.588 (75.4) | **0.558** (78.0) | 0.581 (75.7) | 0.685 (65.3) |
-| wordnet_hypernym (131072) | **0.296** (94.2) | 0.299 (94.0) | 0.300 (94.0) | 0.487 (86.1) |
-| dbpedia_l3 (131072) | 0.352 (91.9) | 0.331 (92.7) | **0.322** (93.0) | 0.350 (91.8) |
+**Growing depth l_n** (4 layers for graphs, 5 for vision, 6 for language at this size):
 
-* Hyperbolic with c = 0.1 or 1 matches Euclidean or beats it slightly. c = 10 is the worst setting
-  almost everywhere, most clearly on wordnet_hypernym and CIFAR10.
-* These are single-seed numbers, so differences of about 0.01 RMSE are within noise.
+| dataset (n) | TR | MR c = 0.001 | MR c = 0.1 | MR c = 1 | MR c = 10 |
+|---|---|---|---|---|---|
+| ZINC (10000) | 0.851 (MAE 0.34) | **0.687** (MAE 0.28) | 0.706 (MAE 0.29) | 0.881 (MAE 0.31) | 1.026 (MAE 0.40) |
+| PATTERN (10000) | **0.433** (86.6) | 0.458 (85.5) | 0.456 (85.7) | 0.437 (86.5) | 0.479 (83.7) |
+| CLUSTER (10000) | 0.610 (72.3) | **0.604** (72.9) | 0.610 (72.4) | 0.613 (72.0) | 0.609 (72.5) |
+| MNIST (55000) | **0.134** (98.9) | 0.153 (98.7) | 0.145 (98.8) | 0.156 (98.6) | 0.167 (98.3) |
+| CIFAR10 (45000) | 0.550 (78.6) | **0.529** (80.5) | 0.535 (79.7) | 0.552 (78.7) | 0.668 (67.2) |
+| wordnet_hypernym (160000) | **0.288** (94.6) | 0.290 (94.2) | 0.298 (94.2) | 0.301 (94.2) | 0.457 (88.1) |
+| dbpedia_l3 (240942) | 0.338 (92.8) | 0.316 (93.4) | **0.310** (93.6) | 0.321 (93.8) | 0.339 (92.5) |
+
+**Fixed depth, 1 layer:**
+
+| dataset (n) | TR | MR c = 0.001 | MR c = 0.1 | MR c = 1 | MR c = 10 |
+|---|---|---|---|---|---|
+| ZINC (10000) | 1.088 (MAE 0.47) | 1.098 (MAE 0.47) | **1.032** (MAE 0.43) | 1.064 (MAE 0.50) | 1.140 (MAE 0.55) |
+| PATTERN (10000) | **0.522** (80.2) | 0.618 (69.8) | 0.578 (74.2) | 0.559 (76.8) | 0.649 (64.8) |
+| CLUSTER (10000) | 0.785 (48.7) | 0.783 (48.8) | **0.781** (49.1) | 0.792 (48.1) | 0.856 (35.5) |
+| MNIST (55000) | 0.190 (97.4) | 0.174 (98.0) | 0.172 (98.0) | **0.162** (98.3) | 0.212 (97.0) |
+| CIFAR10 (45000) | 0.774 (53.6) | 0.732 (59.4) | 0.718 (60.8) | **0.715** (61.4) | 0.784 (51.8) |
+| wordnet_hypernym (160000) | **0.290** (94.5) | 0.298 (94.0) | 0.300 (94.2) | 0.317 (93.3) | 0.438 (86.4) |
+| dbpedia_l3 (240942) | **0.307** (93.7) | 0.329 (93.1) | 0.315 (93.4) | 0.318 (93.2) | 0.347 (92.1) |
+
+* **Growing vs. fixed depth:** growing depth is clearly better on the graph datasets and CIFAR10, and slightly better on
+  MNIST. On CLUSTER, one layer barely improves with more data. On the language
+  datasets one layer is about as good; on dbpedia_l3, TR with one layer has the lowest RMSE of both regimes.
+* **TR vs. MR, growing depth:** MR with a small curvature (c = 0.001 or 0.1) is best on ZINC, CIFAR10 and dbpedia_l3, and
+  marginally on CLUSTER. TR is best on PATTERN, MNIST and wordnet_hypernym, with small margins.
+* **TR vs. MR, one layer:** MR is best on ZINC, MNIST and CIFAR10, and marginally on CLUSTER. TR is best on PATTERN
+  (clearly), wordnet_hypernym and dbpedia_l3.
+* **Curvature:** c = 10 is the worst setting on every dataset in both regimes, except CLUSTER with growing depth,
+  where all settings end close together.
+* These are single-seed numbers, so small differences (about 0.01 RMSE) should not be interpreted.
+* Some runs, mostly graph runs with c = 10 at small n, stop at a poor solution, so jumps in those curves
+  may reflect optimization rather than sample size.
 * The full curves over n are in `results/sample_size/<modality>/<dataset>/*_excess_risk_*_depth.{csv,png,pdf}`.
