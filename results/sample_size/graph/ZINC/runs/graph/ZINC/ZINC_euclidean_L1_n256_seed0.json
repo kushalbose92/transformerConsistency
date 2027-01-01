@@ -3996,7 +3996,7 @@
    "val_rmse": 1.2420518398284912
   }
  ],
- "command": "/scratch/work/bosek1/transformer_consistency/graph_transformer.py --dataset ZINC --mode euclidean --n_train 256 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/ZINC/runs --resume --min_steps 2000 --max_val 5000",
+ "command": "/scratch/work/bosek1/transformer_consistency/graph_transformer.py --dataset ZINC --mode euclidean --n_train 256 --n_layers 1 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/ZINC/runs --resume --min_steps 2000 --max_val 5000",
  "setting": "euclidean",
  "n_train": 256
 }

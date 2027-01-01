@@ -1,0 +1,9 @@
+=== 2026-12-31 17:20:29 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/graph_transformer.py --dataset CLUSTER --mode hyperbolic --c 10.0 --n_train 128 --n_layers 1 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/CLUSTER/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=CLUSTER | n_train=128 -> l_n formula=1 | n_layers used=1
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=28,710
+epochs=500 bs=32 lr=0.0005 wd=0.0 sched=plateau | device=cuda
+================================================================================
+node types=7 edge types=1 classes/out=6 pe_dim=2 full_graph=False edge_bias=True
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/CLUSTER/runs/graph/CLUSTER/CLUSTER_hyperbolic_c10_L1_n128_seed0 already finished, nothing to do
+FINAL CLUSTER hyperbolic_c10 n=128 | best epoch 74 | val acc 35.4204 | test acc 35.4876 | test rmse 0.8602 | 145s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/CLUSTER/runs/graph/CLUSTER/CLUSTER_hyperbolic_c10_L1_n128_seed0.json

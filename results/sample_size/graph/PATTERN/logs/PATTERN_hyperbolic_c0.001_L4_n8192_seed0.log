@@ -303,3 +303,12 @@ ep  295 | lr 1.95e-06 | train loss 0.3390 | val loss 0.3431 acc 84.8071 | best@2
 ep  296 | lr 1.95e-06 | train loss 0.3386 | val loss 0.3429 acc 84.8106 | best@291 test acc 84.9112 rmse 0.4646 | 33.2s c=0.001
 lr < min_lr: stopping
 FINAL PATTERN hyperbolic_c0.001 n=8192 | best epoch 291 | val acc 84.8224 | test acc 84.9112 | test rmse 0.4646 | 10793s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/PATTERN/runs/graph/PATTERN/PATTERN_hyperbolic_c0.001_L4_n8192_seed0.json
+=== 2026-12-31 17:40:37 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/graph_transformer.py --dataset PATTERN --mode hyperbolic --c 0.001 --n_train 8192 --n_layers 4 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/PATTERN/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=PATTERN | n_train=8192 -> l_n formula=4 | n_layers used=4
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=104,046
+epochs=500 bs=32 lr=0.0005 wd=0.0 sched=plateau | device=cuda
+================================================================================
+node types=3 edge types=1 classes/out=2 pe_dim=2 full_graph=False edge_bias=True
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/PATTERN/runs/graph/PATTERN/PATTERN_hyperbolic_c0.001_L4_n8192_seed0 already finished, nothing to do
+FINAL PATTERN hyperbolic_c0.001 n=8192 | best epoch 291 | val acc 84.8224 | test acc 84.9112 | test rmse 0.4646 | 10793s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/PATTERN/runs/graph/PATTERN/PATTERN_hyperbolic_c0.001_L4_n8192_seed0.json

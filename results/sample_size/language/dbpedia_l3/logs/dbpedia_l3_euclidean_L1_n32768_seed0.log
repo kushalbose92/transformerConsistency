@@ -1,0 +1,23 @@
+=== 2026-12-31 18:38:52 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/language_transformer.py --dataset dbpedia_l3 --mode euclidean --n_train 32768 --n_layers 1 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/language/dbpedia_l3/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=euclidean dataset=dbpedia_l3 | n_train=32768 -> l_n formula=5 | n_layers used=1
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dot norm_first=False | params=1,967,771
+epochs=15 bs=128 lr=0.0005 wd=0.01 sched=cosine | device=cuda
+================================================================================
+task=single | vocab=30000 | classes=219 | max_len=128 | pool=cls | val=5000 test=60794
+ep    1 | lr 5.00e-04 | train loss 5.3060 | val loss 4.9633 acc 8.6000 | best@1 test acc 9.3562 rmse 0.9951 | 2.2s
+ep    2 | lr 4.94e-04 | train loss 4.0122 | val loss 2.7678 acc 53.4600 | best@2 test acc 53.3293 rmse 0.9027 | 1.4s
+ep    3 | lr 4.75e-04 | train loss 1.9599 | val loss 1.1090 acc 80.0400 | best@3 test acc 79.6361 rmse 0.5969 | 1.4s
+ep    4 | lr 4.45e-04 | train loss 0.8432 | val loss 0.6453 acc 86.8600 | best@4 test acc 86.6220 rmse 0.4601 | 1.4s
+ep    5 | lr 4.06e-04 | train loss 0.4688 | val loss 0.5051 acc 88.9000 | best@5 test acc 88.5680 rmse 0.4118 | 1.4s
+ep    6 | lr 3.58e-04 | train loss 0.2994 | val loss 0.4550 acc 89.6400 | best@6 test acc 89.6717 rmse 0.3905 | 1.3s
+ep    7 | lr 3.06e-04 | train loss 0.2054 | val loss 0.4366 acc 90.1800 | best@7 test acc 90.0105 rmse 0.3827 | 1.4s
+ep    8 | lr 2.50e-04 | train loss 0.1491 | val loss 0.4324 acc 90.1200 | best@7 test acc 90.0105 rmse 0.3827 | 1.3s
+ep    9 | lr 1.94e-04 | train loss 0.1127 | val loss 0.4320 acc 90.3800 | best@9 test acc 90.2655 rmse 0.3783 | 1.4s
+ep   10 | lr 1.42e-04 | train loss 0.0904 | val loss 0.4354 acc 90.3000 | best@9 test acc 90.2655 rmse 0.3783 | 1.5s
+ep   11 | lr 9.41e-05 | train loss 0.0767 | val loss 0.4381 acc 90.3000 | best@9 test acc 90.2655 rmse 0.3783 | 1.4s
+ep   12 | lr 5.45e-05 | train loss 0.0682 | val loss 0.4400 acc 90.2000 | best@9 test acc 90.2655 rmse 0.3783 | 1.4s
+ep   13 | lr 2.48e-05 | train loss 0.0631 | val loss 0.4412 acc 90.2200 | best@9 test acc 90.2655 rmse 0.3783 | 1.4s
+ep   14 | lr 6.27e-06 | train loss 0.0613 | val loss 0.4413 acc 90.1400 | best@9 test acc 90.2655 rmse 0.3783 | 1.4s
+ep   15 | lr 0.00e+00 | train loss 0.0585 | val loss 0.4414 acc 90.1000 | best@9 test acc 90.2655 rmse 0.3783 | 1.4s
+FINAL dbpedia_l3 euclidean n=32768 | best epoch 9 | val acc 90.38 | test acc 90.27 (macro-F1 88.46) | test rmse 0.3783 | 35s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/language/dbpedia_l3/runs/language/dbpedia_l3/dbpedia_l3_euclidean_L1_n32768_seed0.json

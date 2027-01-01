@@ -4230,7 +4230,7 @@
    "val_rmse": 0.4972207844257355
   }
  ],
- "command": "/scratch/work/bosek1/transformer_consistency/graph_transformer.py --dataset PATTERN --mode euclidean --n_train 512 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/PATTERN/runs --resume --min_steps 2000 --max_val 5000",
+ "command": "/scratch/work/bosek1/transformer_consistency/graph_transformer.py --dataset PATTERN --mode euclidean --n_train 512 --n_layers 2 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/PATTERN/runs --resume --min_steps 2000 --max_val 5000",
  "setting": "euclidean",
  "n_train": 512
 }

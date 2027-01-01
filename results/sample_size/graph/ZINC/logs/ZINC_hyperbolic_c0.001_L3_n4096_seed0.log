@@ -383,3 +383,12 @@ ep  375 | lr 1.37e-06 | train loss 0.2998 | val loss 0.4354 mae 0.4354 | best@28
 ep  376 | lr 1.37e-06 | train loss 0.2998 | val loss 0.4354 mae 0.4354 | best@280 test mae 0.4685 rmse 1.0858 | 5.6s c=0.001
 lr < min_lr: stopping
 FINAL ZINC hyperbolic_c0.001 n=4096 | best epoch 280 | val mae 0.4334 | test mae 0.4685 | test rmse 1.0858 | 2340s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/ZINC/runs/graph/ZINC/ZINC_hyperbolic_c0.001_L3_n4096_seed0.json
+=== 2026-12-31 17:25:09 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/graph_transformer.py --dataset ZINC --mode hyperbolic --c 0.001 --n_train 4096 --n_layers 3 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/ZINC/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=ZINC | n_train=4096 -> l_n formula=3 | n_layers used=3
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=80,357
+epochs=1000 bs=128 lr=0.0007 wd=0.0 sched=plateau | device=cuda
+================================================================================
+node types=21 edge types=4 classes/out=1 pe_dim=8 full_graph=False edge_bias=True
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/ZINC/runs/graph/ZINC/ZINC_hyperbolic_c0.001_L3_n4096_seed0 already finished, nothing to do
+FINAL ZINC hyperbolic_c0.001 n=4096 | best epoch 280 | val mae 0.4334 | test mae 0.4685 | test rmse 1.0858 | 2340s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/graph/ZINC/runs/graph/ZINC/ZINC_hyperbolic_c0.001_L3_n4096_seed0.json
