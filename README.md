@@ -197,32 +197,46 @@ uninterrupted run exactly. `--no_save_model` disables checkpoints.
 
 ## Sample-size sweep (test RMSE vs. n)
 
-`sample_size_sweep.py` trains every dataset on n = 2^1, 2^2, …, 2^k samples (k = ⌊log₂ n_train⌋,
-nested subsets, seed 0) in four settings: Euclidean and hyperbolic with c = 0.1, 1, 10. Depth follows
-l_n for each size. Each run uses at least 2,000 optimizer steps (`--min_steps`), so tiny subsets are still
-trained properly. Model selection uses at most 5,000 validation samples (`--max_val`). The test set is always the full test split.
+`sample_size_sweep.py` trains every dataset on nested subsets (seed 0) whose sizes double from a start size
+(128 for graphs, 1024 for vision and language), and finally on the full training set. It runs five settings:
+Euclidean (TR), and hyperbolic (MR) with c = 0.001, 0.1, 1 and 10. There are two depth regimes, selected with `--depth`:
 
-| Modality (one Slurm job) | Datasets (sequential) | Sizes | Runs |
+* `ln`: depth follows l_n at each size.
+* `fixed`: **1 layer** at every size, for all datasets. Where l_n is also 1 (graphs, n = 128 and 256), the run is
+  the same as the l_n run (same run name), so the fixed sweep skips it and reuses that run.
+
+Each run uses at least 2,000 optimizer steps (`--min_steps`). Model selection uses at most 5,000
+validation samples (`--max_val`). The test set is always the full test split.
+
+| dataset | training sizes | l_n depths | fixed depth |
 |---|---|---|---|
-| graph | ZINC, PATTERN, CLUSTER | 2 … 8192 | 3 × 13 × 4 = 156 |
-| vision | MNIST, CIFAR10 | 2 … 32768 | 2 × 15 × 4 = 120 |
-| language | wordnet_hypernym, dbpedia_l3 | 2 … 131072 | 2 × 17 × 4 = 136 |
+| ZINC, PATTERN, CLUSTER | 128 … 8192, 10000 | 1, 1, 2, 2, 3, 3, 4, 4 | 1 |
+| MNIST | 1024 … 32768, 55000 | 2, 3, 3, 4, 4, 5, 5 | 1 |
+| CIFAR10 | 1024 … 32768, 45000 | 2, 3, 3, 4, 4, 5, 5 | 1 |
+| wordnet_hypernym | 1024 … 131072, 160000 | 2, 3, 3, 4, 4, 5, 5, 6, 6 | 1 |
+| dbpedia_l3 | 1024 … 131072, 240942 | 2, 3, 3, 4, 4, 5, 5, 6, 6 | 1 |
+
+Runs from earlier grids (other sizes, and fixed depths of 3 and 4 layers) stay in `runs/` but are not in the
+tables and plots.
 
 Test RMSE: for ZINC, the RMSE of the predicted values. For classification, the RMSE between the predicted class probabilities
 and the one-hot labels (√ of the multi-class Brier score). Accuracy, MAE, macro-F1 and loss are stored too.
 
 ```bash
-sbatch --job-name=ss_graph    sample_size_job.sh graph      # resubmit the same line to continue
-sbatch --job-name=ss_vision   sample_size_job.sh vision
-sbatch --job-name=ss_language sample_size_job.sh language
-python plot_sample_size.py                                  # regenerate all tables/plots
+# one job per dataset and depth regime, all in parallel; resubmit the same line to continue
+sbatch --job-name=ss_ZINC_ln    sample_size_job.sh graph --datasets ZINC --depth ln
+sbatch --job-name=ss_ZINC_fixed sample_size_job.sh graph --datasets ZINC --depth fixed
+# ... likewise PATTERN, CLUSTER (graph), MNIST, CIFAR10 (vision), wordnet_hypernym, dbpedia_l3 (language)
+python sample_size_sweep.py --modality vision --depth fixed --list   # planned runs only
+python plot_sample_size.py                                           # regenerate all tables/plots
 ```
 
 Output per dataset, in `results/sample_size/<modality>/<dataset>/`:
-`<dataset>_test_rmse_vs_ntrain.{csv,png,pdf}`, plus `runs/` (per-run JSON and `best.pt`) and `logs/`.
+`<dataset>_excess_risk_ln_depth.{csv,png,pdf}` and `<dataset>_excess_risk_fixed_depth.{csv,png,pdf}`
+(y-axis: excess risk = test RMSE), plus `runs/` (per-run JSON and `best.pt`) and `logs/`.
 The table and plot are refreshed after every training size, so partial results can be viewed while the job runs.
 
-### Results (seed 0, largest training size)
+### Results of the earlier sweep (seed 0, l_n depth, largest power-of-2 size; c = 0.001 not yet included)
 
 All 412 runs finished (graph 156, vision 120, language 136). Test RMSE (lower is better), with
 accuracy, or MAE for ZINC, in brackets:
@@ -240,4 +254,4 @@ accuracy, or MAE for ZINC, in brackets:
 * Hyperbolic with c = 0.1 or 1 matches Euclidean or beats it slightly. c = 10 is the worst setting
   almost everywhere, most clearly on wordnet_hypernym and CIFAR10.
 * These are single-seed numbers, so differences of about 0.01 RMSE are within noise.
-* The full curves over n are in `results/sample_size/<modality>/<dataset>/*_test_rmse_vs_ntrain.{csv,png,pdf}`.
+* The full curves over n are in `results/sample_size/<modality>/<dataset>/*_excess_risk_*_depth.{csv,png,pdf}`.

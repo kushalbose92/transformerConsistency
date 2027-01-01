@@ -1,8 +1,7 @@
 #!/bin/bash
-# Slurm job for the sample-size sweep of one modality (its datasets run sequentially).
-#   sbatch --job-name=ss_graph    sample_size_job.sh graph
-#   sbatch --job-name=ss_vision   sample_size_job.sh vision
-#   sbatch --job-name=ss_language sample_size_job.sh language
+# Slurm job for the sample-size sweep (datasets of one modality run sequentially).
+#   sbatch --job-name=ss_ZINC_ln    sample_size_job.sh graph --datasets ZINC --depth ln
+#   sbatch --job-name=ss_ZINC_fixed sample_size_job.sh graph --datasets ZINC --depth fixed
 # Resubmitting the same command continues where the previous job stopped (finished runs are skipped).
 #SBATCH --time=5-00:00:00
 #SBATCH --partition=gpu-a100-80g,gpu-h100-80g,gpu-v100-32g
