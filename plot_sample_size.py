@@ -169,7 +169,7 @@ def main():
         if ds not in N_TRAIN or (a.datasets and ds not in a.datasets):
             continue
         for regime in ("ln", "fixed"):
-            depths = {n: depth_of(regime, n) for n in sizes_for(N_TRAIN[ds], START[ds])}
+            depths = {n: depth_of(regime, ds, n) for n in sizes_for(N_TRAIN[ds], START[ds])}
             rows = collect(os.path.join(ds_dir, "runs"), depths)
             base = output_base(ds_dir, ds, regime)
             write_table(rows, base + ".csv")

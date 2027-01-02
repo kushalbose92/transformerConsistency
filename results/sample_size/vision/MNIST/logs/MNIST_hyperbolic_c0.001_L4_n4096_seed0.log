@@ -39,3 +39,13 @@ ep   60 | lr 5.96e-06 | train loss 0.0014 | val loss 0.3048 acc 93.9200 | best@5
 ep   62 | lr 6.63e-07 | train loss 0.0015 | val loss 0.3045 acc 93.9800 | best@56 test acc 94.7400 rmse 0.3012 | 4.4s c=0.001
 ep   63 | lr 0.00e+00 | train loss 0.0017 | val loss 0.3045 acc 93.9800 | best@56 test acc 94.7400 rmse 0.3012 | 4.4s c=0.001
 FINAL MNIST hyperbolic_c0.001 n=4096 | best epoch 56 | val acc 94.06 | test acc 94.74 | test rmse 0.3012 | 388s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/MNIST/runs/vision/MNIST/MNIST_hyperbolic_c0.001_L4_n4096_seed0.json
+=== 2027-01-01 20:30:51 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/vision_transformer.py --dataset MNIST --mode hyperbolic --c 0.001 --n_train 4096 --n_layers 4 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/MNIST/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=hyperbolic dataset=MNIST | n_train=4096 -> l_n formula=3 | n_layers used=4
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dist norm_first=False | params=106,010
+epochs=50 bs=128 lr=0.001 wd=0.05 sched=cosine | device=cuda
+================================================================================
+patch=4 -> 49 tokens (+CLS) | augment=False | pool=cls | val=5000 test=10000
+min_steps 2000: epochs 50 -> 63, evaluating every 2 epochs
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/MNIST/runs/vision/MNIST/MNIST_hyperbolic_c0.001_L4_n4096_seed0 already finished, nothing to do
+FINAL MNIST hyperbolic_c0.001 n=4096 | best epoch 56 | val acc 94.06 | test acc 94.74 | test rmse 0.3012 | 388s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/MNIST/runs/vision/MNIST/MNIST_hyperbolic_c0.001_L4_n4096_seed0.json

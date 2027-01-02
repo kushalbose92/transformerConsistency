@@ -7,7 +7,8 @@ For every dataset with n training samples the model is trained on
 as nested random subsets (same split_seed). The start (START) is 128 for graphs and
 1024 for vision and language. Each size is trained in every setting:
 Euclidean and hyperbolic with curvature c in {0.001, 0.1, 1, 10}. Two depth regimes:
-  --depth ln     the number of layers follows l_n = 1 + floor(log2(n/128)/2) for each size
+  --depth ln     the number of layers follows l_n = 1 + floor(log2(n/n0)/2) for each size,
+                 n0 = 32 for MNIST and dbpedia_l3, 128 for the other datasets (LN_BASE)
   --depth fixed  every size uses the same depth, FIXED_DEPTH = 1 layer, for all datasets
 A fixed-depth run whose depth equals l_n is the same run as the l_n one (same run name). The fixed
 sweep skips those and takes them from the l_n sweep, so both sweeps can run in parallel.
@@ -48,6 +49,9 @@ N_TRAIN = {"ZINC": 10000, "PATTERN": 10000, "CLUSTER": 10000, "MNIST": 55000, "C
 # smallest training size
 START = {"ZINC": 128, "PATTERN": 128, "CLUSTER": 128, "MNIST": 1024, "CIFAR10": 1024,
          "wordnet_hypernym": 1024, "dbpedia_l3": 1024}
+# n0 in l_n = 1 + floor(log2(n/n0)/2), growing-depth regime
+LN_BASE = {"ZINC": 128, "PATTERN": 128, "CLUSTER": 128, "MNIST": 32, "CIFAR10": 128,
+           "wordnet_hypernym": 128, "dbpedia_l3": 32}
 FIXED_DEPTH = 1     # number of layers of the fixed-depth regime, all datasets
 SETTINGS = {
     "euclidean": ["--mode", "euclidean"],
@@ -64,8 +68,8 @@ def sizes_for(n, start):
     return pows + [n]
 
 
-def depth_of(regime, n):
-    return num_transformer_layers(n) if regime == "ln" else FIXED_DEPTH
+def depth_of(regime, ds, n):
+    return num_transformer_layers(n, LN_BASE[ds]) if regime == "ln" else FIXED_DEPTH
 
 
 def output_base(ds_dir, ds, regime):
@@ -93,10 +97,10 @@ def main():
     n_fail = 0
     for ds in datasets:
         sizes = sizes_for(N_TRAIN[ds], a.start or START[ds])
-        depths = {n: depth_of(a.depth, n) for n in sizes}
+        depths = {n: depth_of(a.depth, ds, n) for n in sizes}
         ds_dir = os.path.join(a.out_root, a.modality, ds)
         run_root, log_dir = os.path.join(ds_dir, "runs"), os.path.join(ds_dir, "logs")
-        shared = [n for n in sizes if a.depth == "fixed" and depths[n] == num_transformer_layers(n)]
+        shared = [n for n in sizes if a.depth == "fixed" and depths[n] == depth_of("ln", ds, n)]
         print("=== {} | n={} | depth {} | (size, layers) {} | settings {}".format(
             ds, N_TRAIN[ds], a.depth, [(n, depths[n]) for n in sizes], a.settings), flush=True)
         if shared:

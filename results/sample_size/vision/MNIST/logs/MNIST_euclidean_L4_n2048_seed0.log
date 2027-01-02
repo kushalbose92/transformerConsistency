@@ -49,3 +49,13 @@ ep  120 | lr 4.07e-06 | train loss 0.0014 | val loss 0.3889 acc 92.4400 | best@9
 ep  123 | lr 6.52e-07 | train loss 0.0018 | val loss 0.3889 acc 92.4600 | best@123 test acc 92.8300 rmse 0.3526 | 0.2s
 ep  125 | lr 0.00e+00 | train loss 0.0021 | val loss 0.3889 acc 92.4600 | best@123 test acc 92.8300 rmse 0.3526 | 0.2s
 FINAL MNIST euclidean n=2048 | best epoch 123 | val acc 92.46 | test acc 92.83 | test rmse 0.3526 | 56s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/MNIST/runs/vision/MNIST/MNIST_euclidean_L4_n2048_seed0.json
+=== 2027-01-01 20:30:20 /scratch/work/bosek1/gnn/bin/python /scratch/work/bosek1/transformer_consistency/vision_transformer.py --dataset MNIST --mode euclidean --n_train 2048 --n_layers 4 --seed 0 --out_dir /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/MNIST/runs --resume --min_steps 2000 --max_val 5000
+================================================================================
+mode=euclidean dataset=MNIST | n_train=2048 -> l_n formula=3 | n_layers used=4
+heads=4 d_qkv=64 d_model=64 d_ff=64 score=dot norm_first=False | params=105,994
+epochs=50 bs=128 lr=0.001 wd=0.05 sched=cosine | device=cuda
+================================================================================
+patch=4 -> 49 tokens (+CLS) | augment=False | pool=cls | val=5000 test=10000
+min_steps 2000: epochs 50 -> 125, evaluating every 3 epochs
+resume: /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/MNIST/runs/vision/MNIST/MNIST_euclidean_L4_n2048_seed0 already finished, nothing to do
+FINAL MNIST euclidean n=2048 | best epoch 123 | val acc 92.46 | test acc 92.83 | test rmse 0.3526 | 56s | -> /scratch/work/bosek1/transformer_consistency/results/sample_size/vision/MNIST/runs/vision/MNIST/MNIST_euclidean_L4_n2048_seed0.json

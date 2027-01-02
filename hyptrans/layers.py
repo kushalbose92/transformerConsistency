@@ -16,11 +16,11 @@ import torch.nn as nn
 import torch.nn.functional as F
 
 
-def num_transformer_layers(n):
-    """l_n = 1 + floor( log2(n / 128) / 2 ),  clipped below at 1."""
+def num_transformer_layers(n, n0=128):
+    """l_n = 1 + floor( log2(n / n0) / 2 ),  clipped below at 1."""
     if n <= 0:
         raise ValueError("number of training samples must be positive")
-    return max(1, 1 + int(math.floor(math.log2(n / 128.0) / 2.0)))
+    return max(1, 1 + int(math.floor(math.log2(n / float(n0)) / 2.0)))
 
 
 class ManifoldLinear(nn.Module):
